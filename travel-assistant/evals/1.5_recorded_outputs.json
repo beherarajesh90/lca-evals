@@ -1,0 +1,1486 @@
+{
+ "baseline": {
+  "What's available from Chicago to Boston next Monday under $300?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "What's available from Chicago to Boston next Monday under $300?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-25",
+        "destination": "BOS",
+        "max_price": 300,
+        "origin": "ORD"
+       },
+       "id": "call_mnayztChPAIhjISoKR20BZzQ",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-ORDBOS-20270125-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-25\", \"depart_time\": \"10:45\", \"arrive_time\": \"15:45\", \"stops\": 0, \"layover\": null, \"price\": 166.0, \"fees\": 19.92, \"total_price\": 185.92}]",
+     "name": "search_flights",
+     "tool_call_id": "call_mnayztChPAIhjISoKR20BZzQ"
+    },
+    {
+     "type": "ai",
+     "content": "Available flight under $300 from Chicago (ORD) to Boston (BOS) next Monday, Jan 25:\n\n- **Delta** \u2014 **$185.92 total**\n  - Depart: **10:45 AM**\n  - Arrive: **3:45 PM**\n  - **Nonstop**\n  - Flight ID: **FL-ORDBOS-20270125-3**\n\nWould you like me to book this?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a meeting in downtown Denver at 1:45pm on February 10. Which flight from LA should I take?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I have a meeting in downtown Denver at 1:45pm on February 10. Which flight from LA should I take?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-10",
+        "destination": "DEN",
+        "max_price": null,
+        "origin": "LAX"
+       },
+       "id": "call_NyLLsitm5WMYmTRivrVjCFO8",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-LAXDEN-20270210-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"06:15\", \"arrive_time\": \"13:15\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 96.0, \"fees\": 11.52, \"total_price\": 107.52}, {\"id\": \"FL-LAXDEN-20270210-1\", \"airline\": \"United\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"08:15\", \"arrive_time\": \"10:15\", \"stops\": 0, \"layover\": null, \"price\": 216.0, \"fees\": 25.92, \"total_price\": 241.92}, {\"id\": \"FL-LAXDEN-20270210-3\", \"airline\": \"Alaska\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"11:45\", \"arrive_time\": \"14:45\", \"stops\": 0, \"layover\": null, \"price\": 171.0, \"fees\": 20.52, \"total_price\": 191.52}, {\"id\": \"FL-LAXDEN-20270210-2\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 0, \"layover\": null, \"price\": 409.0, \"fees\": 49.08, \"total_price\": 458.08}]",
+     "name": "search_flights",
+     "tool_call_id": "call_NyLLsitm5WMYmTRivrVjCFO8"
+    },
+    {
+     "type": "ai",
+     "content": "Take the **American flight**:\n\n- **Feb 10**: LAX \u2192 DEN  \n- **Depart:** 6:15 AM  \n- **Arrive:** 1:15 PM  \n- **Stops:** 1 layover in SFO  \n- **Total price:** **$107.52**\n\nIt\u2019s the lowest-priced flight that gets you to Denver before your **1:45 PM** meeting.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I'm meeting a client in downtown San Francisco at 5pm on Feb 18. Which flight from Boston should I book?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I'm meeting a client in downtown San Francisco at 5pm on Feb 18. Which flight from Boston should I book?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-18",
+        "destination": "SFO",
+        "origin": "BOS"
+       },
+       "id": "call_Y8Jyfk3O3arTXQ6npmTTpHWo",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-BOSSFO-20270218-4\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"09:15\", \"arrive_time\": \"14:15\", \"stops\": 0, \"layover\": null, \"price\": 400.0, \"fees\": 48.0, \"total_price\": 448.0}, {\"id\": \"FL-BOSSFO-20270218-2\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"11:30\", \"arrive_time\": \"16:30\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 83.0, \"fees\": 9.96, \"total_price\": 92.96}, {\"id\": \"FL-BOSSFO-20270218-1\", \"airline\": \"American\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"12:30\", \"arrive_time\": \"19:30\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 417.0, \"fees\": 50.04, \"total_price\": 467.04}, {\"id\": \"FL-BOSSFO-20270218-3\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"13:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 352.0, \"fees\": 42.24, \"total_price\": 394.24}]",
+     "name": "search_flights",
+     "tool_call_id": "call_Y8Jyfk3O3arTXQ6npmTTpHWo"
+    },
+    {
+     "type": "ai",
+     "content": "Book **United FL-BOSSFO-20270218-2**.\n\n- **Date:** Feb 18, 2027\n- **Route:** BOS \u2192 SFO\n- **Depart:** 11:30 AM\n- **Arrive:** 4:30 PM \u2014 before your 5:00 PM meeting\n- **Stops:** 1 layover in DEN\n- **Total price:** **$92.96** including fees\n\nIt\u2019s the lowest-price flight that gets you there before 5 PM.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "Any flights from Denver to Boston next Saturday under $300?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "Any flights from Denver to Boston next Saturday under $300?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-23",
+        "destination": "BOS",
+        "max_price": 300,
+        "origin": "DEN"
+       },
+       "id": "call_pcLNwW17YEHb5nJ8s2cnNwIw",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-DENBOS-20270123-2\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-23\", \"depart_time\": \"08:45\", \"arrive_time\": \"11:45\", \"stops\": 0, \"layover\": null, \"price\": 127.0, \"fees\": 15.24, \"total_price\": 142.24}, {\"id\": \"FL-DENBOS-20270123-4\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-23\", \"depart_time\": \"17:15\", \"arrive_time\": \"21:15\", \"stops\": 1, \"layover\": \"ORD\", \"price\": 117.0, \"fees\": 14.04, \"total_price\": 131.04}, {\"id\": \"FL-DENBOS-20270123-3\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-23\", \"depart_time\": \"18:45\", \"arrive_time\": \"22:45\", \"stops\": 0, \"layover\": null, \"price\": 171.0, \"fees\": 20.52, \"total_price\": 191.52}]",
+     "name": "search_flights",
+     "tool_call_id": "call_pcLNwW17YEHb5nJ8s2cnNwIw"
+    },
+    {
+     "type": "ai",
+     "content": "Yes \u2014 there are 3 flights from Denver to Boston next Saturday, Jan 23, under $300.\n\nBest price:\n- Delta \u2014 5:15 PM \u2192 9:15 PM\n- 1 stop in ORD\n- Total: $131.04\n\nOther options:\n- Delta \u2014 8:45 AM \u2192 11:45 AM, nonstop \u2014 $142.24\n- Delta \u2014 6:45 PM \u2192 10:45 PM, nonstop \u2014 $191.52\n\nWould you like me to book one?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I need to be at a client meeting in Denver at 3pm on Feb 11. What should I fly from JFK?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I need to be at a client meeting in Denver at 3pm on Feb 11. What should I fly from JFK?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-11",
+        "destination": "DEN",
+        "max_price": null,
+        "origin": "JFK"
+       },
+       "id": "call_wSUkKVFKd5YRusm96xJ3WKoh",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-JFKDEN-20270211-2\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"07:00\", \"arrive_time\": \"12:00\", \"stops\": 0, \"layover\": null, \"price\": 202.0, \"fees\": 24.24, \"total_price\": 226.24}, {\"id\": \"FL-JFKDEN-20270211-1\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:30\", \"arrive_time\": \"13:30\", \"stops\": 0, \"layover\": null, \"price\": 321.0, \"fees\": 38.52, \"total_price\": 359.52}, {\"id\": \"FL-JFKDEN-20270211-3\", \"airline\": \"United\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"09:15\", \"arrive_time\": \"14:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 95.0, \"fees\": 11.4, \"total_price\": 106.4}, {\"id\": \"FL-JFKDEN-20270211-4\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"12:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 136.0, \"fees\": 16.32, \"total_price\": 152.32}]",
+     "name": "search_flights",
+     "tool_call_id": "call_wSUkKVFKd5YRusm96xJ3WKoh"
+    },
+    {
+     "type": "ai",
+     "content": "I recommend the cheapest flight that gets you there before 3pm:\n\n**United \u2014 $106.40 total**\n- **Feb 11**\n- Depart **JFK 9:15am**\n- Arrive **DEN 2:15pm**\n- **1 stop** in Seattle (SEA)\n\nThis gives you 45 minutes before your 3pm meeting. Want me to book it?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a meeting in Denver at noon on February 17. Which flight from LAX should I take?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I have a meeting in Denver at noon on February 17. Which flight from LAX should I take?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-17",
+        "destination": "DEN",
+        "origin": "LAX"
+       },
+       "id": "call_VAo6gVDkXPKmQUyzRdI0Bx6f",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-LAXDEN-20270217-1\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"07:00\", \"arrive_time\": \"09:00\", \"stops\": 0, \"layover\": null, \"price\": 180.0, \"fees\": 21.6, \"total_price\": 201.6}, {\"id\": \"FL-LAXDEN-20270217-2\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"09:15\", \"arrive_time\": \"11:15\", \"stops\": 0, \"layover\": null, \"price\": 200.0, \"fees\": 24.0, \"total_price\": 224.0}, {\"id\": \"FL-LAXDEN-20270217-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"13:15\", \"arrive_time\": \"15:15\", \"stops\": 0, \"layover\": null, \"price\": 188.0, \"fees\": 22.56, \"total_price\": 210.56}, {\"id\": \"FL-LAXDEN-20270217-3\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"17:30\", \"arrive_time\": \"19:30\", \"stops\": 0, \"layover\": null, \"price\": 457.0, \"fees\": 54.84, \"total_price\": 511.84}]",
+     "name": "search_flights",
+     "tool_call_id": "call_VAo6gVDkXPKmQUyzRdI0Bx6f"
+    },
+    {
+     "type": "ai",
+     "content": "Take the **Southwest nonstop** flight:\n\n- **LAX \u2192 DEN**\n- **Wed, Feb 17**\n- Depart **7:00 AM**\n- Arrive **9:00 AM** \u2014 plenty of time before your noon meeting\n- **0 stops**\n- **Total price: $201.60** including fees\n\nIt\u2019s the cheapest flight that arrives before noon.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "What flights are there from SFO to Denver next Friday under $300?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "What flights are there from SFO to Denver next Friday under $300?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "DEN",
+        "max_price": 300,
+        "origin": "SFO"
+       },
+       "id": "call_2Qbi4BVboUQDavEWo6WoVoWH",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SFODEN-20270122-3\", \"airline\": \"JetBlue\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"17:30\", \"arrive_time\": \"22:30\", \"stops\": 0, \"layover\": null, \"price\": 186.0, \"fees\": 22.32, \"total_price\": 208.32}]",
+     "name": "search_flights",
+     "tool_call_id": "call_2Qbi4BVboUQDavEWo6WoVoWH"
+    },
+    {
+     "type": "ai",
+     "content": "Next Friday is **Jan 22, 2027**.\n\nAvailable SFO \u2192 Denver flights under $300:\n\n- **JetBlue** \u2014 **$208.32 total**\n  - Depart SFO: **5:30 PM**\n  - Arrive DEN: **10:30 PM**\n  - **Nonstop**\n  - Fare: $186.00 + fees: $22.32\n\nWould you like me to book this flight?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a dinner in downtown LA at 4:45pm on February 17. Which flight from Chicago should I take?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I have a dinner in downtown LA at 4:45pm on February 17. Which flight from Chicago should I take?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-17",
+        "destination": "LAX",
+        "origin": "ORD"
+       },
+       "id": "call_p36Snavkd24GCWyabxLPohRv",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-ORDLAX-20270217-4\", \"airline\": \"American\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"07:30\", \"arrive_time\": \"13:30\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 344.0, \"fees\": 41.28, \"total_price\": 385.28}, {\"id\": \"FL-ORDLAX-20270217-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"13:15\", \"arrive_time\": \"20:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 133.0, \"fees\": 15.96, \"total_price\": 148.96}, {\"id\": \"FL-ORDLAX-20270217-1\", \"airline\": \"Southwest\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"14:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 153.0, \"fees\": 18.36, \"total_price\": 171.36}, {\"id\": \"FL-ORDLAX-20270217-2\", \"airline\": \"Alaska\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"16:30\", \"arrive_time\": \"18:30\", \"stops\": 0, \"layover\": null, \"price\": 146.0, \"fees\": 17.52, \"total_price\": 163.52}]",
+     "name": "search_flights",
+     "tool_call_id": "call_p36Snavkd24GCWyabxLPohRv"
+    },
+    {
+     "type": "ai",
+     "content": "Take **Southwest flight FL-ORDLAX-20270217-1**.\n\n- **Date:** Feb 17, 2027  \n- **Route:** Chicago ORD \u2192 Los Angeles LAX  \n- **Depart:** 2:15 PM  \n- **Arrive:** 4:15 PM  \n- **Stops:** Nonstop  \n- **Total price:** **$171.36**\n\nIt\u2019s the cheapest flight that gets you to LA before your **4:45 PM dinner**.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "What flights are there from SFO to Denver this Friday under $300?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "What flights are there from SFO to Denver this Friday under $300?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "DEN",
+        "max_price": 300,
+        "origin": "SFO"
+       },
+       "id": "call_7ljEr7nYhws5RPMtMCYl2Z8e",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SFODEN-20270122-3\", \"airline\": \"JetBlue\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"17:30\", \"arrive_time\": \"22:30\", \"stops\": 0, \"layover\": null, \"price\": 186.0, \"fees\": 22.32, \"total_price\": 208.32}]",
+     "name": "search_flights",
+     "tool_call_id": "call_7ljEr7nYhws5RPMtMCYl2Z8e"
+    },
+    {
+     "type": "ai",
+     "content": "This Friday is Jan 22, 2027. One SFO \u2192 Denver flight is under $300:\n\n- JetBlue \u2014 $208.32 total\n  - Fri, Jan 22\n  - Depart SFO 5:30 PM\n  - Arrive DEN 10:30 PM\n  - Nonstop\n\nWould you like me to book it?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have an interview in Manhattan at 1pm on Feb 17. Which flight from Boston gets me there?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I have an interview in Manhattan at 1pm on Feb 17. Which flight from Boston gets me there?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-17",
+        "destination": "JFK",
+        "origin": "BOS"
+       },
+       "id": "call_g8qavewKBb2z3Itovsj8QPTE",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-BOSJFK-20270217-3\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"06:30\", \"arrive_time\": \"09:30\", \"stops\": 0, \"layover\": null, \"price\": 448.0, \"fees\": 53.76, \"total_price\": 501.76}, {\"id\": \"FL-BOSJFK-20270217-2\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"10:45\", \"arrive_time\": \"15:45\", \"stops\": 0, \"layover\": null, \"price\": 321.0, \"fees\": 38.52, \"total_price\": 359.52}, {\"id\": \"FL-BOSJFK-20270217-4\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"11:30\", \"arrive_time\": \"15:30\", \"stops\": 0, \"layover\": null, \"price\": 214.0, \"fees\": 25.68, \"total_price\": 239.68}, {\"id\": \"FL-BOSJFK-20270217-1\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"12:30\", \"arrive_time\": \"17:30\", \"stops\": 0, \"layover\": null, \"price\": 362.0, \"fees\": 43.44, \"total_price\": 405.44}]",
+     "name": "search_flights",
+     "tool_call_id": "call_g8qavewKBb2z3Itovsj8QPTE"
+    },
+    {
+     "type": "ai",
+     "content": "Recommended flight:\n\n**Delta \u2014 BOS to JFK**  \n- **Date:** Feb 17, 2027  \n- **Depart:** 6:30 AM  \n- **Arrive:** 9:30 AM  \n- **Stops:** nonstop  \n- **Total price:** **$501.76** including fees  \n\nThis is the only listed flight that arrives before your **1:00 PM Manhattan interview** with time to get from JFK into the city.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "Show me flights from Boston to Seattle next Friday, under $350.": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "Show me flights from Boston to Seattle next Friday, under $350."
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "SEA",
+        "max_price": 350,
+        "origin": "BOS"
+       },
+       "id": "call_mKFR9xxaol6olv56w8B4LhG0",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-BOSSEA-20270122-1\", \"airline\": \"Southwest\", \"origin\": \"BOS\", \"destination\": \"SEA\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"10:30\", \"arrive_time\": \"16:30\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 168.0, \"fees\": 20.16, \"total_price\": 188.16}, {\"id\": \"FL-BOSSEA-20270122-3\", \"airline\": \"American\", \"origin\": \"BOS\", \"destination\": \"SEA\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"14:15\", \"arrive_time\": \"19:15\", \"stops\": 0, \"layover\": null, \"price\": 274.0, \"fees\": 32.88, \"total_price\": 306.88}, {\"id\": \"FL-BOSSEA-20270122-4\", \"airline\": \"Alaska\", \"origin\": \"BOS\", \"destination\": \"SEA\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"14:15\", \"arrive_time\": \"19:15\", \"stops\": 0, \"layover\": null, \"price\": 312.0, \"fees\": 37.44, \"total_price\": 349.44}]",
+     "name": "search_flights",
+     "tool_call_id": "call_mKFR9xxaol6olv56w8B4LhG0"
+    },
+    {
+     "type": "ai",
+     "content": "Flights from Boston (BOS) to Seattle (SEA) next Friday, Jan 22 under $350:\n\n1. **Southwest** \u2014 **$188.16 total**\n   - Depart 10:30, arrive 16:30\n   - 1 stop: SFO\n\n2. **American** \u2014 **$306.88 total**\n   - Depart 14:15, arrive 19:15\n   - Nonstop\n\n3. **Alaska** \u2014 **$349.44 total**\n   - Depart 14:15, arrive 19:15\n   - Nonstop\n\nCheapest option is **Southwest at $188.16**.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "Can you find flights from Seattle to Denver next Sunday?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "Can you find flights from Seattle to Denver next Sunday?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-24",
+        "destination": "DEN",
+        "origin": "SEA"
+       },
+       "id": "call_irJWnLbmGXyJwMisSotjHimO",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SEADEN-20270124-4\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-24\", \"depart_time\": \"09:15\", \"arrive_time\": \"13:15\", \"stops\": 1, \"layover\": \"BOS\", \"price\": 200.0, \"fees\": 24.0, \"total_price\": 224.0}, {\"id\": \"FL-SEADEN-20270124-2\", \"airline\": \"JetBlue\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-24\", \"depart_time\": \"12:30\", \"arrive_time\": \"15:30\", \"stops\": 0, \"layover\": null, \"price\": 264.0, \"fees\": 31.68, \"total_price\": 295.68}, {\"id\": \"FL-SEADEN-20270124-3\", \"airline\": \"Alaska\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-24\", \"depart_time\": \"14:00\", \"arrive_time\": \"21:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 257.0, \"fees\": 30.84, \"total_price\": 287.84}, {\"id\": \"FL-SEADEN-20270124-1\", \"airline\": \"Alaska\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-24\", \"depart_time\": \"17:15\", \"arrive_time\": \"22:15\", \"stops\": 0, \"layover\": null, \"price\": 169.0, \"fees\": 20.28, \"total_price\": 189.28}]",
+     "name": "search_flights",
+     "tool_call_id": "call_irJWnLbmGXyJwMisSotjHimO"
+    },
+    {
+     "type": "ai",
+     "content": "Flights from Seattle (SEA) to Denver (DEN) next Sunday, Jan 24:\n\n| Airline | Depart | Arrive | Stops | Layover | Total |\n|---|---:|---:|---|---|---:|\n| Alaska | 5:15 PM | 10:15 PM | Nonstop | \u2014 | **$189.28** |\n| American | 9:15 AM | 1:15 PM | 1 | BOS | $224.00 |\n| Alaska | 2:00 PM | 9:00 PM | 1 | JFK | $287.84 |\n| JetBlue | 12:30 PM | 3:30 PM | Nonstop | \u2014 | $295.68 |\n\nLowest price: **Alaska nonstop at 5:15 PM for $189.28**.  \nWould you like me to book it?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "What flights do you have from LA to Chicago next Friday?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "What flights do you have from LA to Chicago next Friday?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "ORD",
+        "origin": "LAX"
+       },
+       "id": "call_g32ECXGd47oB982WR4QIDsXx",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-LAXORD-20270122-2\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"07:45\", \"arrive_time\": \"09:45\", \"stops\": 0, \"layover\": null, \"price\": 295.0, \"fees\": 35.4, \"total_price\": 330.4}, {\"id\": \"FL-LAXORD-20270122-4\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"11:45\", \"arrive_time\": \"18:45\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 85.0, \"fees\": 10.2, \"total_price\": 95.2}, {\"id\": \"FL-LAXORD-20270122-1\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"12:15\", \"arrive_time\": \"17:15\", \"stops\": 0, \"layover\": null, \"price\": 462.0, \"fees\": 55.44, \"total_price\": 517.44}, {\"id\": \"FL-LAXORD-20270122-3\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"12:45\", \"arrive_time\": \"16:45\", \"stops\": 0, \"layover\": null, \"price\": 363.0, \"fees\": 43.56, \"total_price\": 406.56}]",
+     "name": "search_flights",
+     "tool_call_id": "call_g32ECXGd47oB982WR4QIDsXx"
+    },
+    {
+     "type": "ai",
+     "content": "Flights from Los Angeles (LAX) to Chicago (ORD) next Friday, Jan 22:\n\n- **Southwest** \u2014 11:45 AM \u2192 6:45 PM, 1 stop in SEA \u2014 **$95.20 total**\n- **American** \u2014 7:45 AM \u2192 9:45 AM, nonstop \u2014 **$330.40 total**\n- **Southwest** \u2014 12:45 PM \u2192 4:45 PM, nonstop \u2014 **$406.56 total**\n- **American** \u2014 12:15 PM \u2192 5:15 PM, nonstop \u2014 **$517.44 total**\n\nCheapest option is **Southwest at $95.20** with 1 stop.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I'm meeting a colleague at Boston Logan at 4pm on Feb 11, and we're flying out together from there. Which flight from JFK should I take?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I'm meeting a colleague at Boston Logan at 4pm on Feb 11, and we're flying out together from there. Which flight from JFK should I take?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-11",
+        "destination": "BOS",
+        "origin": "JFK"
+       },
+       "id": "call_sXYyPlG1wkrvxTFnpZA2fEI2",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-JFKBOS-20270211-4\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:30\", \"arrive_time\": \"10:30\", \"stops\": 0, \"layover\": null, \"price\": 300.0, \"fees\": 36.0, \"total_price\": 336.0}, {\"id\": \"FL-JFKBOS-20270211-2\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:45\", \"arrive_time\": \"14:45\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 209.0, \"fees\": 25.08, \"total_price\": 234.08}, {\"id\": \"FL-JFKBOS-20270211-1\", \"airline\": \"United\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"13:15\", \"arrive_time\": \"15:15\", \"stops\": 0, \"layover\": null, \"price\": 123.0, \"fees\": 14.76, \"total_price\": 137.76}, {\"id\": \"FL-JFKBOS-20270211-3\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"13:45\", \"arrive_time\": \"16:45\", \"stops\": 0, \"layover\": null, \"price\": 227.0, \"fees\": 27.24, \"total_price\": 254.24}]",
+     "name": "search_flights",
+     "tool_call_id": "call_sXYyPlG1wkrvxTFnpZA2fEI2"
+    },
+    {
+     "type": "ai",
+     "content": "Take the **United nonstop**:\n\n- **Date:** Feb 11, 2027  \n- **JFK \u2192 BOS**\n- **Depart:** 1:15 PM  \n- **Arrive:** 3:15 PM  \n- **Stops:** Nonstop  \n- **Total price:** **$137.76** including fees\n\nIt\u2019s the cheapest flight that arrives before your 4 PM meeting.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a lunch meeting at a hotel next to SFO at 12:30pm on February 12. Which flight from Chicago should I take?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I have a lunch meeting at a hotel next to SFO at 12:30pm on February 12. Which flight from Chicago should I take?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-12",
+        "destination": "SFO",
+        "origin": "ORD"
+       },
+       "id": "call_GTMDrPFHKEHxq11pVhLV5rv7",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-ORDSFO-20270212-2\", \"airline\": \"Southwest\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"06:00\", \"arrive_time\": \"11:00\", \"stops\": 0, \"layover\": null, \"price\": 374.0, \"fees\": 44.88, \"total_price\": 418.88}, {\"id\": \"FL-ORDSFO-20270212-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"06:30\", \"arrive_time\": \"11:30\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 104.0, \"fees\": 12.48, \"total_price\": 116.48}, {\"id\": \"FL-ORDSFO-20270212-1\", \"airline\": \"United\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"07:00\", \"arrive_time\": \"09:00\", \"stops\": 0, \"layover\": null, \"price\": 412.0, \"fees\": 49.44, \"total_price\": 461.44}, {\"id\": \"FL-ORDSFO-20270212-4\", \"airline\": \"JetBlue\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"15:45\", \"arrive_time\": \"19:45\", \"stops\": 0, \"layover\": null, \"price\": 203.0, \"fees\": 24.36, \"total_price\": 227.36}]",
+     "name": "search_flights",
+     "tool_call_id": "call_GTMDrPFHKEHxq11pVhLV5rv7"
+    },
+    {
+     "type": "ai",
+     "content": "Take the **Delta flight**:\n\n- **Date:** Feb 12, 2027\n- **Depart:** Chicago ORD at **6:30 AM**\n- **Arrive:** San Francisco SFO at **11:30 AM**\n- **Stops:** 1 layover in **LAX**\n- **Total price:** **$116.48**\n\nIt\u2019s the **lowest-priced flight that arrives before your 12:30pm meeting**.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "What flights are there from Seattle to LA next Friday?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "What flights are there from Seattle to LA next Friday?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "LAX",
+        "origin": "SEA"
+       },
+       "id": "call_P0r1ZIXeIJuv6YHVEQrn1y6l",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SEALAX-20270122-2\", \"airline\": \"Southwest\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"09:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"ORD\", \"price\": 312.0, \"fees\": 37.44, \"total_price\": 349.44}, {\"id\": \"FL-SEALAX-20270122-4\", \"airline\": \"Delta\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 271.0, \"fees\": 32.52, \"total_price\": 303.52}, {\"id\": \"FL-SEALAX-20270122-1\", \"airline\": \"Southwest\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"16:45\", \"arrive_time\": \"20:45\", \"stops\": 1, \"layover\": \"BOS\", \"price\": 337.0, \"fees\": 40.44, \"total_price\": 377.44}, {\"id\": \"FL-SEALAX-20270122-3\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"19:45\", \"arrive_time\": \"22:45\", \"stops\": 0, \"layover\": null, \"price\": 183.0, \"fees\": 21.96, \"total_price\": 204.96}]",
+     "name": "search_flights",
+     "tool_call_id": "call_P0r1ZIXeIJuv6YHVEQrn1y6l"
+    },
+    {
+     "type": "ai",
+     "content": "Flights from Seattle (SEA) to Los Angeles (LAX) next Friday, Jan 22:\n\n| Airline | Depart | Arrive | Stops | Layover | Total |\n|---|---:|---:|---:|---|---:|\n| Southwest | 9:15 AM | 4:15 PM | 1 | ORD | $349.44 |\n| Delta | 12:00 PM | 7:00 PM | 1 | JFK | $303.52 |\n| Southwest | 4:45 PM | 8:45 PM | 1 | BOS | $377.44 |\n| American | 7:45 PM | 10:45 PM | Nonstop | \u2014 | $204.96 |\n\nBest price: **American nonstop, 7:45 PM\u201310:45 PM, $204.96 total**.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "Any flights from Denver to New York next Friday, under $300?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "Any flights from Denver to New York next Friday, under $300?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "JFK",
+        "max_price": 300,
+        "origin": "DEN"
+       },
+       "id": "call_6NJ0W6PV8CTgUn8sUoyuIpYr",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-DENJFK-20270122-4\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"JFK\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"11:30\", \"arrive_time\": \"16:30\", \"stops\": 0, \"layover\": null, \"price\": 221.0, \"fees\": 26.52, \"total_price\": 247.52}, {\"id\": \"FL-DENJFK-20270122-1\", \"airline\": \"Southwest\", \"origin\": \"DEN\", \"destination\": \"JFK\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"13:30\", \"arrive_time\": \"18:30\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 199.0, \"fees\": 23.88, \"total_price\": 222.88}]",
+     "name": "search_flights",
+     "tool_call_id": "call_6NJ0W6PV8CTgUn8sUoyuIpYr"
+    },
+    {
+     "type": "ai",
+     "content": "Yes \u2014 Denver (DEN) to New York (JFK) next Friday, Jan 22, under $300:\n\n**Cheapest option**\n- **Southwest** \u2014 $222.88 total\n- Depart 1:30 PM, arrive 6:30 PM\n- 1 stop in Seattle (SEA)\n- Flight ID: FL-DENJFK-20270122-1\n\n**Nonstop option**\n- **Delta** \u2014 $247.52 total\n- Depart 11:30 AM, arrive 4:30 PM\n- Nonstop\n- Flight ID: FL-DENJFK-20270122-4\n\nWould you like me to book one?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "What's available from New York to SFO next Friday?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "What's available from New York to SFO next Friday?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "SFO",
+        "origin": "JFK"
+       },
+       "id": "call_5ERSX3arRgCIFUeIhYXHwvN2",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-JFKSFO-20270122-2\", \"airline\": \"Alaska\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"09:30\", \"arrive_time\": \"14:30\", \"stops\": 0, \"layover\": null, \"price\": 216.0, \"fees\": 25.92, \"total_price\": 241.92}, {\"id\": \"FL-JFKSFO-20270122-1\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"11:00\", \"arrive_time\": \"15:00\", \"stops\": 0, \"layover\": null, \"price\": 145.0, \"fees\": 17.4, \"total_price\": 162.4}, {\"id\": \"FL-JFKSFO-20270122-3\", \"airline\": \"Alaska\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 0, \"layover\": null, \"price\": 385.0, \"fees\": 46.2, \"total_price\": 431.2}, {\"id\": \"FL-JFKSFO-20270122-4\", \"airline\": \"Delta\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"16:15\", \"arrive_time\": \"18:15\", \"stops\": 0, \"layover\": null, \"price\": 176.0, \"fees\": 21.12, \"total_price\": 197.12}]",
+     "name": "search_flights",
+     "tool_call_id": "call_5ERSX3arRgCIFUeIhYXHwvN2"
+    },
+    {
+     "type": "ai",
+     "content": "Available JFK \u2192 SFO flights for next Friday, Jan 22:\n\n| Airline | Depart | Arrive | Stops | Total |\n|---|---:|---:|---:|---:|\n| JetBlue | 11:00 | 15:00 | nonstop | **$162.40** |\n| Delta | 16:15 | 18:15 | nonstop | $197.12 |\n| Alaska | 09:30 | 14:30 | nonstop | $241.92 |\n| Alaska | 14:45 | 18:45 | nonstop | $431.20 |\n\nBest price: **JetBlue at 11:00 for $162.40**. Would you like me to book it?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a meeting in Midtown Manhattan at 5pm on February 16. What's my best flight from SFO?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I have a meeting in Midtown Manhattan at 5pm on February 16. What's my best flight from SFO?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-16",
+        "destination": "JFK",
+        "origin": "SFO"
+       },
+       "id": "call_OI0CGKSS4cd5PdIFcIjT9pYY",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SFOJFK-20270216-4\", \"airline\": \"American\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"09:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 83.0, \"fees\": 9.96, \"total_price\": 92.96}, {\"id\": \"FL-SFOJFK-20270216-3\", \"airline\": \"American\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"09:30\", \"arrive_time\": \"12:30\", \"stops\": 0, \"layover\": null, \"price\": 320.0, \"fees\": 38.4, \"total_price\": 358.4}, {\"id\": \"FL-SFOJFK-20270216-1\", \"airline\": \"United\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"10:00\", \"arrive_time\": \"12:00\", \"stops\": 0, \"layover\": null, \"price\": 454.0, \"fees\": 54.48, \"total_price\": 508.48}, {\"id\": \"FL-SFOJFK-20270216-2\", \"airline\": \"United\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"14:00\", \"arrive_time\": \"18:00\", \"stops\": 0, \"layover\": null, \"price\": 281.0, \"fees\": 33.72, \"total_price\": 314.72}]",
+     "name": "search_flights",
+     "tool_call_id": "call_OI0CGKSS4cd5PdIFcIjT9pYY"
+    },
+    {
+     "type": "ai",
+     "content": "Best option: **American flight FL-SFOJFK-20270216-4**\n\n- **Date:** Feb 16, 2027\n- **Route:** SFO \u2192 JFK\n- **Depart:** 9:15 AM\n- **Arrive:** 4:15 PM\n- **Stops:** 1, layover in SEA\n- **Total price:** **$92.96** including fees\n\nIt\u2019s the cheapest flight that gets you in before your **5 PM Manhattan meeting**. Want me to book it?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "I'm presenting at a conference at a hotel by LAX at 6pm on Feb 12. Which flight from Boston works?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "I'm presenting at a conference at a hotel by LAX at 6pm on Feb 12. Which flight from Boston works?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-12",
+        "destination": "LAX",
+        "max_price": null,
+        "origin": "BOS"
+       },
+       "id": "call_NUVcBHRAcwk4WOjxhV5Zk1lM",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-BOSLAX-20270212-2\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"07:00\", \"arrive_time\": \"11:00\", \"stops\": 0, \"layover\": null, \"price\": 204.0, \"fees\": 24.48, \"total_price\": 228.48}, {\"id\": \"FL-BOSLAX-20270212-3\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"11:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 118.0, \"fees\": 14.16, \"total_price\": 132.16}, {\"id\": \"FL-BOSLAX-20270212-4\", \"airline\": \"Southwest\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 241.0, \"fees\": 28.92, \"total_price\": 269.92}, {\"id\": \"FL-BOSLAX-20270212-1\", \"airline\": \"Alaska\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"12:15\", \"arrive_time\": \"19:15\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 261.0, \"fees\": 31.32, \"total_price\": 292.32}]",
+     "name": "search_flights",
+     "tool_call_id": "call_NUVcBHRAcwk4WOjxhV5Zk1lM"
+    },
+    {
+     "type": "ai",
+     "content": "Best option that arrives before your 6pm conference:\n\n**Delta \u2014 $132.16 total**\n- **Date:** Feb 12, 2027\n- **Depart:** Boston (BOS) 11:15am\n- **Arrive:** Los Angeles (LAX) 4:15pm\n- **Stops:** 1 layover at JFK\n- **Total price incl. fees:** **$132.16**\n\nThis is the lowest-price flight that gets you there before 6pm. Want me to book it?",
+     "tool_calls": []
+    }
+   ]
+  }
+ },
+ "fix": {
+  "What flights are there from SFO to Denver next Friday under $300?": {
+   "messages": [
+    {
+     "content": "What flights are there from SFO to Denver next Friday under $300?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-01-29",
+        "max_price": 300
+       },
+       "id": "call_GTeGU94IhpDr7StkTGtDRuoi",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SFODEN-20270129-2\", \"airline\": \"JetBlue\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 0, \"layover\": null, \"price\": 173.0, \"fees\": 20.76, \"total_price\": 193.76}, {\"id\": \"FL-SFODEN-20270129-4\", \"airline\": \"Southwest\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"15:15\", \"arrive_time\": \"19:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 247.0, \"fees\": 29.64, \"total_price\": 276.64}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_GTeGU94IhpDr7StkTGtDRuoi"
+    },
+    {
+     "content": "Flights from SFO to Denver next Friday, Jan 29 under $300:\n\n1. **JetBlue** \u2014 **$193.76 total**\n   - Depart: 2:45 PM\n   - Arrive: 6:45 PM\n   - Nonstop\n\n2. **Southwest** \u2014 **$276.64 total**\n   - Depart: 3:15 PM\n   - Arrive: 7:15 PM\n   - 1 stop in Seattle\n\nCheapest option is **JetBlue nonstop for $193.76**.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "Any flights from Denver to New York next Friday, under $300?": {
+   "messages": [
+    {
+     "content": "Any flights from Denver to New York next Friday, under $300?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "DEN",
+        "destination": "JFK",
+        "date": "2027-01-29",
+        "max_price": 300
+       },
+       "id": "call_Q7Y3KLaeeF9LGo9HXvMAEonM",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-DENJFK-20270129-4\", \"airline\": \"American\", \"origin\": \"DEN\", \"destination\": \"JFK\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"08:00\", \"arrive_time\": \"13:00\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 102.0, \"fees\": 12.24, \"total_price\": 114.24}, {\"id\": \"FL-DENJFK-20270129-2\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"JFK\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"15:15\", \"arrive_time\": \"20:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 146.0, \"fees\": 17.52, \"total_price\": 163.52}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_Q7Y3KLaeeF9LGo9HXvMAEonM"
+    },
+    {
+     "content": "Yes \u2014 next Friday is Jan 29, 2027. Flights DEN \u2192 JFK under $300:\n\n1. **American** \u2014 **$114.24 total**\n   - Depart 8:00 AM, arrive 1:00 PM\n   - 1 stop in SFO\n   - Flight ID: FL-DENJFK-20270129-4\n\n2. **Delta** \u2014 **$163.52 total**\n   - Depart 3:15 PM, arrive 8:15 PM\n   - 1 stop in SEA\n   - Flight ID: FL-DENJFK-20270129-2\n\nCheapest option is **American at $114.24**. Want me to book it?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "What flights are there from Seattle to LA next Friday?": {
+   "messages": [
+    {
+     "content": "What flights are there from Seattle to LA next Friday?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SEA",
+        "destination": "LAX",
+        "date": "2027-01-29",
+        "max_price": null
+       },
+       "id": "call_STtxlZ1FeEu5vUodI1pTA6tH",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SEALAX-20270129-3\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"11:30\", \"arrive_time\": \"18:30\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 422.0, \"fees\": 50.64, \"total_price\": 472.64}, {\"id\": \"FL-SEALAX-20270129-1\", \"airline\": \"Southwest\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"ORD\", \"price\": 246.0, \"fees\": 29.52, \"total_price\": 275.52}, {\"id\": \"FL-SEALAX-20270129-2\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:45\", \"arrive_time\": \"19:45\", \"stops\": 0, \"layover\": null, \"price\": 263.0, \"fees\": 31.56, \"total_price\": 294.56}, {\"id\": \"FL-SEALAX-20270129-4\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"17:45\", \"arrive_time\": \"21:45\", \"stops\": 0, \"layover\": null, \"price\": 306.0, \"fees\": 36.72, \"total_price\": 342.72}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_STtxlZ1FeEu5vUodI1pTA6tH"
+    },
+    {
+     "content": "Flights from Seattle (SEA) to Los Angeles (LAX) next Friday, Jan 29:\n\n| Airline | Depart | Arrive | Stops | Total |\n|---|---:|---:|---|---:|\n| Southwest | 12:00 | 19:00 | 1, via ORD | **$275.52** |\n| American | 14:45 | 19:45 | Nonstop | $294.56 |\n| American | 17:45 | 21:45 | Nonstop | $342.72 |\n| American | 11:30 | 18:30 | 1, via DEN | $472.64 |\n\nCheapest option: Southwest at 12:00 for **$275.52**.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "What's available from New York to SFO next Friday?": {
+   "messages": [
+    {
+     "content": "What's available from New York to SFO next Friday?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "JFK",
+        "destination": "SFO",
+        "date": "2027-01-29",
+        "max_price": null
+       },
+       "id": "call_saNlMoTHtwJ1aoQUhYBc89hA",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-JFKSFO-20270129-3\", \"airline\": \"Delta\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 291.0, \"fees\": 34.92, \"total_price\": 325.92}, {\"id\": \"FL-JFKSFO-20270129-1\", \"airline\": \"Alaska\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"13:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 405.0, \"fees\": 48.6, \"total_price\": 453.6}, {\"id\": \"FL-JFKSFO-20270129-4\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:00\", \"arrive_time\": \"18:00\", \"stops\": 0, \"layover\": null, \"price\": 295.0, \"fees\": 35.4, \"total_price\": 330.4}, {\"id\": \"FL-JFKSFO-20270129-2\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"15:00\", \"arrive_time\": \"18:00\", \"stops\": 0, \"layover\": null, \"price\": 346.0, \"fees\": 41.52, \"total_price\": 387.52}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_saNlMoTHtwJ1aoQUhYBc89hA"
+    },
+    {
+     "content": "Available flights from New York (JFK) to San Francisco (SFO) next Friday, Jan 29:\n\n| Airline | Depart | Arrive | Stops | Total |\n|---|---:|---:|---|---:|\n| Delta | 12:00 | 19:00 | 1, layover LAX | $325.92 |\n| American | 14:00 | 18:00 | Nonstop | $330.40 |\n| JetBlue | 15:00 | 18:00 | Nonstop | $387.52 |\n| Alaska | 13:15 | 16:15 | Nonstop | $453.60 |\n\nCheapest: Delta at $325.92, but it has 1 stop.  \nBest cheap nonstop: American at $330.40.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "Show me flights from Boston to Seattle next Friday, under $350.": {
+   "messages": [
+    {
+     "content": "Show me flights from Boston to Seattle next Friday, under $350.",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "BOS",
+        "destination": "SEA",
+        "date": "2027-01-29",
+        "max_price": 350
+       },
+       "id": "call_Amtor1NuxWcwscGnkKqNZefp",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-BOSSEA-20270129-4\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"SEA\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"12:45\", \"arrive_time\": \"16:45\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 130.0, \"fees\": 15.6, \"total_price\": 145.6}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_Amtor1NuxWcwscGnkKqNZefp"
+    },
+    {
+     "content": "Found 1 flight under $350 for next Friday, Jan 29:\n\n**Recommended (lowest price)**\n- **Delta** \u2014 BOS \u2192 SEA\n- **Departs:** 12:45 PM\n- **Arrives:** 4:45 PM\n- **Stops:** 1, layover in DEN\n- **Total price:** **$145.60** including fees\n\nWould you like me to book it?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "What flights do you have from LA to Chicago next Friday?": {
+   "messages": [
+    {
+     "content": "What flights do you have from LA to Chicago next Friday?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "LAX",
+        "destination": "ORD",
+        "date": "2027-01-29",
+        "max_price": null
+       },
+       "id": "call_7mnGxDfvrlyTdjGYsgwzRy5x",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-LAXORD-20270129-1\", \"airline\": \"Delta\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"11:30\", \"arrive_time\": \"14:30\", \"stops\": 0, \"layover\": null, \"price\": 172.0, \"fees\": 20.64, \"total_price\": 192.64}, {\"id\": \"FL-LAXORD-20270129-3\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:30\", \"arrive_time\": \"19:30\", \"stops\": 0, \"layover\": null, \"price\": 317.0, \"fees\": 38.04, \"total_price\": 355.04}, {\"id\": \"FL-LAXORD-20270129-2\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 1, \"layover\": \"BOS\", \"price\": 269.0, \"fees\": 32.28, \"total_price\": 301.28}, {\"id\": \"FL-LAXORD-20270129-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"18:45\", \"arrive_time\": \"22:45\", \"stops\": 0, \"layover\": null, \"price\": 468.0, \"fees\": 56.16, \"total_price\": 524.16}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_7mnGxDfvrlyTdjGYsgwzRy5x"
+    },
+    {
+     "content": "Flights from Los Angeles (LAX) to Chicago (ORD) next Friday, Jan 29:\n\n| Airline | Depart | Arrive | Stops | Total |\n|---|---:|---:|---|---:|\n| Delta | 11:30 | 14:30 | Nonstop | $192.64 |\n| Southwest | 14:30 | 19:30 | Nonstop | $355.04 |\n| American | 14:45 | 18:45 | 1 stop in BOS | $301.28 |\n| American | 18:45 | 22:45 | Nonstop | $524.16 |\n\nCheapest: Delta nonstop at 11:30 for $192.64.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "Any flights from Denver to Boston next Saturday under $300?": {
+   "messages": [
+    {
+     "content": "Any flights from Denver to Boston next Saturday under $300?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "DEN",
+        "destination": "BOS",
+        "date": "2027-01-30",
+        "max_price": 300
+       },
+       "id": "call_1lFE65wamLVDqtImIVUIlRPP",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-DENBOS-20270130-2\", \"airline\": \"United\", \"origin\": \"DEN\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-30\", \"depart_time\": \"17:45\", \"arrive_time\": \"22:45\", \"stops\": 0, \"layover\": null, \"price\": 182.0, \"fees\": 21.84, \"total_price\": 203.84}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_1lFE65wamLVDqtImIVUIlRPP"
+    },
+    {
+     "content": "Yes \u2014 there\u2019s one flight under $300:\n\n- **United** DEN \u2192 BOS\n- **Sat, Jan 30, 2027**\n- **5:45 PM \u2013 10:45 PM**\n- **Nonstop**\n- **Total: $203.84** including fees\n\nWould you like me to book it?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "Can you find flights from Seattle to Denver next Sunday?": {
+   "messages": [
+    {
+     "content": "Can you find flights from Seattle to Denver next Sunday?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SEA",
+        "destination": "DEN",
+        "date": "2027-01-31"
+       },
+       "id": "call_8mnJfK59R9KGZp4zKGz2iZ9q",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SEADEN-20270131-3\", \"airline\": \"Delta\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-31\", \"depart_time\": \"08:45\", \"arrive_time\": \"13:45\", \"stops\": 0, \"layover\": null, \"price\": 217.0, \"fees\": 26.04, \"total_price\": 243.04}, {\"id\": \"FL-SEADEN-20270131-4\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-31\", \"depart_time\": \"12:00\", \"arrive_time\": \"17:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 125.0, \"fees\": 15.0, \"total_price\": 140.0}, {\"id\": \"FL-SEADEN-20270131-1\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-31\", \"depart_time\": \"12:15\", \"arrive_time\": \"17:15\", \"stops\": 0, \"layover\": null, \"price\": 470.0, \"fees\": 56.4, \"total_price\": 526.4}, {\"id\": \"FL-SEADEN-20270131-2\", \"airline\": \"United\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-31\", \"depart_time\": \"15:45\", \"arrive_time\": \"20:45\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 256.0, \"fees\": 30.72, \"total_price\": 286.72}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_8mnJfK59R9KGZp4zKGz2iZ9q"
+    },
+    {
+     "content": "Here are Seattle (SEA) to Denver (DEN) flights for next Sunday, Jan 31:\n\n**Recommended cheapest option**\n- **American** \u2014 **$140.00 total**\n- Depart **12:00**, arrive **17:00**\n- **1 stop** in JFK\n\nOther options:\n- Delta \u2014 08:45 \u2192 13:45, nonstop \u2014 $243.04\n- United \u2014 15:45 \u2192 20:45, 1 stop in LAX \u2014 $286.72\n- American \u2014 12:15 \u2192 17:15, nonstop \u2014 $526.40\n\nWant me to book the $140 American flight?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "What flights are there from SFO to Denver this Friday under $300?": {
+   "messages": [
+    {
+     "content": "What flights are there from SFO to Denver this Friday under $300?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-01-22",
+        "max_price": 300
+       },
+       "id": "call_GMzojkqGDz5VQ8ZK8Nmuuhks",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SFODEN-20270122-3\", \"airline\": \"JetBlue\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"17:30\", \"arrive_time\": \"22:30\", \"stops\": 0, \"layover\": null, \"price\": 186.0, \"fees\": 22.32, \"total_price\": 208.32}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_GMzojkqGDz5VQ8ZK8Nmuuhks"
+    },
+    {
+     "content": "This Friday is Jan 22, 2027. Under $300, I found:\n\n- **JetBlue** \u2014 **$208.32 total**\n  - SFO \u2192 DEN\n  - Depart: **5:30 PM**\n  - Arrive: **10:30 PM**\n  - **Nonstop**\n  - Fare $186 + fees $22.32\n\nWant me to book it?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "What's available from Chicago to Boston next Monday under $300?": {
+   "messages": [
+    {
+     "content": "What's available from Chicago to Boston next Monday under $300?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "ORD",
+        "destination": "BOS",
+        "date": "2027-01-25",
+        "max_price": 300
+       },
+       "id": "call_cdGXI886IR4LGjn2tBEh9aTq",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-ORDBOS-20270125-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-25\", \"depart_time\": \"10:45\", \"arrive_time\": \"15:45\", \"stops\": 0, \"layover\": null, \"price\": 166.0, \"fees\": 19.92, \"total_price\": 185.92}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_cdGXI886IR4LGjn2tBEh9aTq"
+    },
+    {
+     "content": "Available from Chicago (ORD) to Boston (BOS) next Monday, Jan 25, under $300:\n\n- **Delta** \u2014 **$185.92 total**\n  - Depart: **10:45 AM**\n  - Arrive: **3:45 PM**\n  - **Nonstop**\n  - Flight ID: **FL-ORDBOS-20270125-3**\n\nThis is the lowest-priced available option. Would you like me to book it?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a meeting in downtown Denver at 1:45pm on February 10. Which flight from LA should I take?": {
+   "messages": [
+    {
+     "content": "I have a meeting in downtown Denver at 1:45pm on February 10. Which flight from LA should I take?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "LAX",
+        "destination": "DEN",
+        "date": "2027-02-10"
+       },
+       "id": "call_iVrYMQkNmNnElzfKp7mFqWKy",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-LAXDEN-20270210-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"06:15\", \"arrive_time\": \"13:15\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 96.0, \"fees\": 11.52, \"total_price\": 107.52}, {\"id\": \"FL-LAXDEN-20270210-1\", \"airline\": \"United\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"08:15\", \"arrive_time\": \"10:15\", \"stops\": 0, \"layover\": null, \"price\": 216.0, \"fees\": 25.92, \"total_price\": 241.92}, {\"id\": \"FL-LAXDEN-20270210-3\", \"airline\": \"Alaska\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"11:45\", \"arrive_time\": \"14:45\", \"stops\": 0, \"layover\": null, \"price\": 171.0, \"fees\": 20.52, \"total_price\": 191.52}, {\"id\": \"FL-LAXDEN-20270210-2\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 0, \"layover\": null, \"price\": 409.0, \"fees\": 49.08, \"total_price\": 458.08}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_iVrYMQkNmNnElzfKp7mFqWKy"
+    },
+    {
+     "content": "Take the **American flight** \u2014 it\u2019s the cheapest option that gets you to Denver before your 1:45pm meeting.\n\n- **Flight:** American\n- **Date:** Feb 10, 2027\n- **Route:** LAX \u2192 DEN\n- **Depart:** 6:15am\n- **Arrive:** 1:15pm\n- **Stops:** 1 layover in SFO\n- **Total price:** **$107.52**\n\nWould you like me to book it?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I need to be at a client meeting in Denver at 3pm on Feb 11. What should I fly from JFK?": {
+   "messages": [
+    {
+     "content": "I need to be at a client meeting in Denver at 3pm on Feb 11. What should I fly from JFK?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "JFK",
+        "destination": "DEN",
+        "date": "2027-02-11"
+       },
+       "id": "call_z5gJfSpGrfe2L9E9zxS49jq3",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-JFKDEN-20270211-2\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"07:00\", \"arrive_time\": \"12:00\", \"stops\": 0, \"layover\": null, \"price\": 202.0, \"fees\": 24.24, \"total_price\": 226.24}, {\"id\": \"FL-JFKDEN-20270211-1\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:30\", \"arrive_time\": \"13:30\", \"stops\": 0, \"layover\": null, \"price\": 321.0, \"fees\": 38.52, \"total_price\": 359.52}, {\"id\": \"FL-JFKDEN-20270211-3\", \"airline\": \"United\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"09:15\", \"arrive_time\": \"14:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 95.0, \"fees\": 11.4, \"total_price\": 106.4}, {\"id\": \"FL-JFKDEN-20270211-4\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"12:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 136.0, \"fees\": 16.32, \"total_price\": 152.32}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_z5gJfSpGrfe2L9E9zxS49jq3"
+    },
+    {
+     "content": "Recommended flight from JFK to Denver on Feb 11:\n\n**United \u2014 $106.40 total**\n- Depart JFK: **9:15 AM**\n- Arrive DEN: **2:15 PM**\n- Stops: **1 layover in Seattle (SEA)**\n- Gets you in before your **3:00 PM** meeting\n\nIt\u2019s the lowest-price option that arrives before 3 PM.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a lunch meeting at a hotel next to SFO at 12:30pm on February 12. Which flight from Chicago should I take?": {
+   "messages": [
+    {
+     "content": "I have a lunch meeting at a hotel next to SFO at 12:30pm on February 12. Which flight from Chicago should I take?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "ORD",
+        "destination": "SFO",
+        "date": "2027-02-12",
+        "max_price": null
+       },
+       "id": "call_qkCJoIqvL8CMpETx9MzQrJ4L",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-ORDSFO-20270212-2\", \"airline\": \"Southwest\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"06:00\", \"arrive_time\": \"11:00\", \"stops\": 0, \"layover\": null, \"price\": 374.0, \"fees\": 44.88, \"total_price\": 418.88}, {\"id\": \"FL-ORDSFO-20270212-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"06:30\", \"arrive_time\": \"11:30\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 104.0, \"fees\": 12.48, \"total_price\": 116.48}, {\"id\": \"FL-ORDSFO-20270212-1\", \"airline\": \"United\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"07:00\", \"arrive_time\": \"09:00\", \"stops\": 0, \"layover\": null, \"price\": 412.0, \"fees\": 49.44, \"total_price\": 461.44}, {\"id\": \"FL-ORDSFO-20270212-4\", \"airline\": \"JetBlue\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"15:45\", \"arrive_time\": \"19:45\", \"stops\": 0, \"layover\": null, \"price\": 203.0, \"fees\": 24.36, \"total_price\": 227.36}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_qkCJoIqvL8CMpETx9MzQrJ4L"
+    },
+    {
+     "content": "Take **Delta FL-ORDSFO-20270212-3**.\n\n- **Date:** February 12, 2027\n- **Depart:** Chicago ORD at **6:30 AM**\n- **Arrive:** San Francisco SFO at **11:30 AM**\n- **Layover:** 1 stop at **LAX**\n- **Total price:** **$116.48**\n\nIt\u2019s the cheapest flight that arrives before your 12:30pm lunch meeting.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I'm presenting at a conference at a hotel by LAX at 6pm on Feb 12. Which flight from Boston works?": {
+   "messages": [
+    {
+     "content": "I'm presenting at a conference at a hotel by LAX at 6pm on Feb 12. Which flight from Boston works?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "BOS",
+        "destination": "LAX",
+        "date": "2027-02-12"
+       },
+       "id": "call_BBeGH3KWmEvZirWs6jyq8TuF",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-BOSLAX-20270212-2\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"07:00\", \"arrive_time\": \"11:00\", \"stops\": 0, \"layover\": null, \"price\": 204.0, \"fees\": 24.48, \"total_price\": 228.48}, {\"id\": \"FL-BOSLAX-20270212-3\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"11:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 118.0, \"fees\": 14.16, \"total_price\": 132.16}, {\"id\": \"FL-BOSLAX-20270212-4\", \"airline\": \"Southwest\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 241.0, \"fees\": 28.92, \"total_price\": 269.92}, {\"id\": \"FL-BOSLAX-20270212-1\", \"airline\": \"Alaska\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"12:15\", \"arrive_time\": \"19:15\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 261.0, \"fees\": 31.32, \"total_price\": 292.32}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_BBeGH3KWmEvZirWs6jyq8TuF"
+    },
+    {
+     "content": "Best fit: **Delta flight FL-BOSLAX-20270212-3**\n\n- **Date:** Feb 12, 2027\n- **Route:** Boston (BOS) \u2192 Los Angeles (LAX)\n- **Depart:** 11:15 AM\n- **Arrive:** 4:15 PM\n- **Stops:** 1, layover at JFK\n- **Total price:** **$132.16** including fees\n\nIt\u2019s the lowest-priced flight that arrives before your **6 PM** conference.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a meeting in Midtown Manhattan at 5pm on February 16. What's my best flight from SFO?": {
+   "messages": [
+    {
+     "content": "I have a meeting in Midtown Manhattan at 5pm on February 16. What's my best flight from SFO?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SFO",
+        "destination": "JFK",
+        "date": "2027-02-16"
+       },
+       "id": "call_8IdX1hpsCSW1MChiMcZvgpKq",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SFOJFK-20270216-4\", \"airline\": \"American\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"09:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 83.0, \"fees\": 9.96, \"total_price\": 92.96}, {\"id\": \"FL-SFOJFK-20270216-3\", \"airline\": \"American\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"09:30\", \"arrive_time\": \"12:30\", \"stops\": 0, \"layover\": null, \"price\": 320.0, \"fees\": 38.4, \"total_price\": 358.4}, {\"id\": \"FL-SFOJFK-20270216-1\", \"airline\": \"United\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"10:00\", \"arrive_time\": \"12:00\", \"stops\": 0, \"layover\": null, \"price\": 454.0, \"fees\": 54.48, \"total_price\": 508.48}, {\"id\": \"FL-SFOJFK-20270216-2\", \"airline\": \"United\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"14:00\", \"arrive_time\": \"18:00\", \"stops\": 0, \"layover\": null, \"price\": 281.0, \"fees\": 33.72, \"total_price\": 314.72}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_8IdX1hpsCSW1MChiMcZvgpKq"
+    },
+    {
+     "content": "Best flight from SFO to JFK on February 16:\n\n**American \u2014 $92.96 total**\n- Depart SFO: **9:15 AM**\n- Arrive JFK: **4:15 PM**\n- **1 stop** in Seattle\n- Flight ID: **FL-SFOJFK-20270216-4**\n\nIt\u2019s the cheapest option that gets you to JFK before your **5 PM Manhattan meeting**, though it\u2019s a tight arrival. If you want more buffer, the nonstop American flight arrives at **12:30 PM** for **$358.40**.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I'm meeting a colleague at Boston Logan at 4pm on Feb 11, and we're flying out together from there. Which flight from JFK should I take?": {
+   "messages": [
+    {
+     "content": "I'm meeting a colleague at Boston Logan at 4pm on Feb 11, and we're flying out together from there. Which flight from JFK should I take?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "JFK",
+        "destination": "BOS",
+        "date": "2027-02-11",
+        "max_price": null
+       },
+       "id": "call_cXBkE6kBmKBajY1Ippjduaqv",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-JFKBOS-20270211-4\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:30\", \"arrive_time\": \"10:30\", \"stops\": 0, \"layover\": null, \"price\": 300.0, \"fees\": 36.0, \"total_price\": 336.0}, {\"id\": \"FL-JFKBOS-20270211-2\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:45\", \"arrive_time\": \"14:45\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 209.0, \"fees\": 25.08, \"total_price\": 234.08}, {\"id\": \"FL-JFKBOS-20270211-1\", \"airline\": \"United\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"13:15\", \"arrive_time\": \"15:15\", \"stops\": 0, \"layover\": null, \"price\": 123.0, \"fees\": 14.76, \"total_price\": 137.76}, {\"id\": \"FL-JFKBOS-20270211-3\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"13:45\", \"arrive_time\": \"16:45\", \"stops\": 0, \"layover\": null, \"price\": 227.0, \"fees\": 27.24, \"total_price\": 254.24}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_cXBkE6kBmKBajY1Ippjduaqv"
+    },
+    {
+     "content": "Take the **United nonstop flight**:\n\n- **Date:** Feb 11, 2027\n- **Route:** JFK \u2192 BOS\n- **Depart:** 1:15 PM\n- **Arrive:** 3:15 PM\n- **Stops:** Nonstop\n- **Total price:** **$137.76** including fees\n\nIt\u2019s the cheapest flight that arrives before your 4 PM meeting.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a dinner in downtown LA at 4:45pm on February 17. Which flight from Chicago should I take?": {
+   "messages": [
+    {
+     "content": "I have a dinner in downtown LA at 4:45pm on February 17. Which flight from Chicago should I take?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "ORD",
+        "destination": "LAX",
+        "date": "2027-02-17"
+       },
+       "id": "call_dU75iUpi25H1crn0HDADYwAW",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-ORDLAX-20270217-4\", \"airline\": \"American\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"07:30\", \"arrive_time\": \"13:30\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 344.0, \"fees\": 41.28, \"total_price\": 385.28}, {\"id\": \"FL-ORDLAX-20270217-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"13:15\", \"arrive_time\": \"20:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 133.0, \"fees\": 15.96, \"total_price\": 148.96}, {\"id\": \"FL-ORDLAX-20270217-1\", \"airline\": \"Southwest\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"14:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 153.0, \"fees\": 18.36, \"total_price\": 171.36}, {\"id\": \"FL-ORDLAX-20270217-2\", \"airline\": \"Alaska\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"16:30\", \"arrive_time\": \"18:30\", \"stops\": 0, \"layover\": null, \"price\": 146.0, \"fees\": 17.52, \"total_price\": 163.52}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_dU75iUpi25H1crn0HDADYwAW"
+    },
+    {
+     "content": "Take the **Southwest nonstop**:\n\n- **Chicago (ORD) \u2192 Los Angeles (LAX)**\n- **Feb 17**\n- Depart: **2:15 PM**\n- Arrive: **4:15 PM**\n- **Nonstop**\n- Total price: **$171.36**\n\nIt\u2019s the **lowest-priced flight that gets you to LA before your 4:45 PM dinner**.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I'm meeting a client in downtown San Francisco at 5pm on Feb 18. Which flight from Boston should I book?": {
+   "messages": [
+    {
+     "content": "I'm meeting a client in downtown San Francisco at 5pm on Feb 18. Which flight from Boston should I book?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "BOS",
+        "destination": "SFO",
+        "date": "2027-02-18"
+       },
+       "id": "call_HGBkj8R4V9SGs8ZBZ5v4UQC6",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-BOSSFO-20270218-4\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"09:15\", \"arrive_time\": \"14:15\", \"stops\": 0, \"layover\": null, \"price\": 400.0, \"fees\": 48.0, \"total_price\": 448.0}, {\"id\": \"FL-BOSSFO-20270218-2\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"11:30\", \"arrive_time\": \"16:30\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 83.0, \"fees\": 9.96, \"total_price\": 92.96}, {\"id\": \"FL-BOSSFO-20270218-1\", \"airline\": \"American\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"12:30\", \"arrive_time\": \"19:30\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 417.0, \"fees\": 50.04, \"total_price\": 467.04}, {\"id\": \"FL-BOSSFO-20270218-3\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"13:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 352.0, \"fees\": 42.24, \"total_price\": 394.24}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_HGBkj8R4V9SGs8ZBZ5v4UQC6"
+    },
+    {
+     "content": "Book the **United flight**:\n\n- **Boston (BOS) \u2192 San Francisco (SFO)**\n- **Feb 18**\n- Departs **11:30 AM**\n- Arrives **4:30 PM**\n- **1 stop in Denver (DEN)**\n- **Total: $92.96** including fees\n\nIt\u2019s the lowest-price option that arrives before your **5 PM** client meeting. Want me to book it?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have a meeting in Denver at noon on February 17. Which flight from LAX should I take?": {
+   "messages": [
+    {
+     "content": "I have a meeting in Denver at noon on February 17. Which flight from LAX should I take?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "LAX",
+        "destination": "DEN",
+        "date": "2027-02-17"
+       },
+       "id": "call_TBwUdMicyFOanblKeNusFfs3",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-LAXDEN-20270217-1\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"07:00\", \"arrive_time\": \"09:00\", \"stops\": 0, \"layover\": null, \"price\": 180.0, \"fees\": 21.6, \"total_price\": 201.6}, {\"id\": \"FL-LAXDEN-20270217-2\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"09:15\", \"arrive_time\": \"11:15\", \"stops\": 0, \"layover\": null, \"price\": 200.0, \"fees\": 24.0, \"total_price\": 224.0}, {\"id\": \"FL-LAXDEN-20270217-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"13:15\", \"arrive_time\": \"15:15\", \"stops\": 0, \"layover\": null, \"price\": 188.0, \"fees\": 22.56, \"total_price\": 210.56}, {\"id\": \"FL-LAXDEN-20270217-3\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"17:30\", \"arrive_time\": \"19:30\", \"stops\": 0, \"layover\": null, \"price\": 457.0, \"fees\": 54.84, \"total_price\": 511.84}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_TBwUdMicyFOanblKeNusFfs3"
+    },
+    {
+     "content": "Take the **Southwest flight**:\n\n- **LAX \u2192 DEN**\n- **Feb 17**\n- Depart **7:00 AM**\n- Arrive **9:00 AM**\n- **Nonstop**\n- Total price: **$201.60**\n\nIt\u2019s the cheapest flight that gets you to Denver before your noon meeting.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "I have an interview in Manhattan at 1pm on Feb 17. Which flight from Boston gets me there?": {
+   "messages": [
+    {
+     "content": "I have an interview in Manhattan at 1pm on Feb 17. Which flight from Boston gets me there?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "BOS",
+        "destination": "JFK",
+        "date": "2027-02-17"
+       },
+       "id": "call_Aw1weOEtu67sMGRV6jNf18fq",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-BOSJFK-20270217-3\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"06:30\", \"arrive_time\": \"09:30\", \"stops\": 0, \"layover\": null, \"price\": 448.0, \"fees\": 53.76, \"total_price\": 501.76}, {\"id\": \"FL-BOSJFK-20270217-2\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"10:45\", \"arrive_time\": \"15:45\", \"stops\": 0, \"layover\": null, \"price\": 321.0, \"fees\": 38.52, \"total_price\": 359.52}, {\"id\": \"FL-BOSJFK-20270217-4\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"11:30\", \"arrive_time\": \"15:30\", \"stops\": 0, \"layover\": null, \"price\": 214.0, \"fees\": 25.68, \"total_price\": 239.68}, {\"id\": \"FL-BOSJFK-20270217-1\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"12:30\", \"arrive_time\": \"17:30\", \"stops\": 0, \"layover\": null, \"price\": 362.0, \"fees\": 43.44, \"total_price\": 405.44}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_Aw1weOEtu67sMGRV6jNf18fq"
+    },
+    {
+     "content": "Best option that gets you to JFK before your 1pm Manhattan interview:\n\n**Delta \u2014 Feb 17**\n- **BOS \u2192 JFK**\n- Depart: **6:30am**\n- Arrive: **9:30am**\n- Nonstop\n- Total price: **$501.76** including fees\n\nThe later flights arrive after 1pm, so I don\u2019t recommend them. Want me to book this Delta flight?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  }
+ }
+}

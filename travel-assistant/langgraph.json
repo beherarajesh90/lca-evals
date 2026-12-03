@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "travel_assistant": "./travel_assistant/agent.py:agent"
+  },
+  "env": ".env"
+}

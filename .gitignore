@@ -1,0 +1,17 @@
+.env
+*.db
+__pycache__/
+.venv/
+ci_results.json
+main.json
+pr.json
+comment.md
+.DS_Store
+.langgraph_api/
+.ipynb_checkpoints/
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+credentials.json

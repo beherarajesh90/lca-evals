@@ -1,0 +1,115 @@
+name: Evals
+
+# On every pull request that changes the agent or its evals, run evals/ci.py
+# twice: once on main and once on the PR branch. The PR side fails if any
+# evaluator's average drops below its minimum in MIN_SCORES, which blocks the
+# merge when this check is required. The main side is for comparison.
+#
+# Then evals/ci_comment.py writes one comment on the pull request: the scores
+# against their minimums, a link that compares both experiments in LangSmith,
+# and the examples that pass on main but fail on the PR. Each new push updates
+# the same comment.
+#
+# Add LANGSMITH_API_KEY and OPENAI_API_KEY under Settings > Secrets and
+# variables > Actions on your repo. The key's workspace needs the
+# travel-assistant-flight-questions dataset from 1.1.
+#
+# Two optional secrets, also under Settings > Secrets and variables > Actions.
+# Leave them out and the defaults apply.
+# - LANGSMITH_WORKSPACE_ID: add it if your API key can reach more than one
+#   workspace. Use the ID of the workspace that has the dataset.
+# - LANGSMITH_ENDPOINT: add it if you're on EU or self-hosted LangSmith
+#   (for EU, https://eu.api.smith.langchain.com).
+on:
+  pull_request:
+    paths:
+      - "travel-assistant/travel_assistant/**"
+      - "travel-assistant/evals/**"
+      - ".github/workflows/eval.yml"
+
+# A new commit on the PR cancels the run that's still going.
+concurrency:
+  group: evals-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: write
+
+# The agent lives in travel-assistant/, so every run step starts there.
+defaults:
+  run:
+    working-directory: travel-assistant
+
+jobs:
+  eval:
+    # A fixed name per side, so branch protection can require "eval (pr)".
+    name: eval (${{ matrix.side }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - side: main
+            ref: ${{ github.event.pull_request.base.sha }}
+          - side: pr
+            ref: ${{ github.event.pull_request.head.sha }}
+    # Only the PR side can fail the check.
+    continue-on-error: ${{ matrix.side == 'main' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+
+      - uses: astral-sh/setup-uv@v4
+
+      - run: uv sync --frozen
+
+      - name: Run evals on ${{ matrix.side }}
+        env:
+          LANGSMITH_API_KEY: ${{ secrets.LANGSMITH_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LANGSMITH_WORKSPACE_ID: ${{ secrets.LANGSMITH_WORKSPACE_ID }}
+          LANGSMITH_ENDPOINT: ${{ secrets.LANGSMITH_ENDPOINT }}
+          LANGSMITH_TRACING: "true"
+          EXPERIMENT_PREFIX: pr-${{ github.event.pull_request.number }}-${{ matrix.side }}
+          RESULTS_PATH: ${{ matrix.side }}.json
+        run: uv run python evals/ci.py
+
+      # Save the results even when the scores fail, so the comment can use them.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.side }}
+          path: travel-assistant/${{ matrix.side }}.json
+          if-no-files-found: ignore
+
+  comment:
+    needs: eval
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          merge-multiple: true
+          path: travel-assistant
+
+      - run: python3 evals/ci_comment.py main.json pr.json > comment.md
+
+      # Update the comment from an earlier push if there is one, or add a new one.
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const body = require("fs").readFileSync("travel-assistant/comment.md", "utf8");
+            const { owner, repo } = context.repo;
+            const issue_number = context.issue.number;
+            const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number });
+            const old = comments.find((c) => c.user.type === "Bot" && c.body.includes("<!-- evals-ci -->"));
+            if (old) {
+              await github.rest.issues.updateComment({ owner, repo, comment_id: old.id, body });
+            } else {
+              await github.rest.issues.createComment({ owner, repo, issue_number, body });
+            }
