@@ -4,7 +4,7 @@ This is the agent you'll evaluate throughout the LangChain Academy agent evals c
 
 ## Setup
 
-You'll need Python 3.12 or later, [uv](https://docs.astral.sh/uv/), an OpenAI API key, and a LangSmith API key. The free LangSmith developer tier is enough for most of the course.
+You'll need Python 3.12 or later, [uv](https://docs.astral.sh/uv/), an LLM API key (`OPENROUTER_API_KEY` or `GEMINI_API_KEY`, or `OPENAI_API_KEY`), and a LangSmith API key. The free LangSmith developer tier is enough for most of the course.
 
 1. Clone the repo and install the agent and its dependencies:
 
@@ -21,7 +21,9 @@ You'll need Python 3.12 or later, [uv](https://docs.astral.sh/uv/), an OpenAI AP
     ```
 
     ```
-    OPENAI_API_KEY=sk-...
+    OPENROUTER_API_KEY=sk-or-...
+    # or GEMINI_API_KEY=...
+    # or OPENAI_API_KEY=sk-...
     LANGSMITH_API_KEY=lsv2_...
     LANGSMITH_TRACING=true
     LANGSMITH_PROJECT=travel-assistant
@@ -206,4 +208,5 @@ sqlite3 travel.db "SELECT * FROM reservations"
 | `TRAVEL_TODAY` | `2027-01-19` | The date the agent treats as today |
 | `TRAVEL_DB_PATH` | `travel.db` | Where the database file lives |
 | `TRAVEL_USER_ID` | `user_001` | Which traveler the agent helps when the run doesn't pass one in |
-| `TRAVEL_MODEL` | `openai:gpt-5.5` | The model the agent uses |
+| `TRAVEL_VENDOR` | Auto-detected | Vendor to use (`openrouter`, `gemini`, or `openai`). Auto-detected from `OPENROUTER_API_KEY`, `GEMINI_API_KEY`/`GOOGLE_API_KEY`, or `OPENAI_API_KEY`. |
+| `TRAVEL_MODEL` | Vendor default | Model for the active vendor (defaults: `google/gemini-2.5-flash-lite` for OpenRouter, `gemini-3.8-flash` for Gemini, `gpt-5.5` for OpenAI) |

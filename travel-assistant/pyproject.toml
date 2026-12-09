@@ -6,6 +6,8 @@ requires-python = ">=3.12"
 dependencies = [
     "langchain>=1.0",
     "langchain-openai>=1.0",
+    "langchain-google-genai",
+    "langchain-openrouter",
     "python-dotenv>=1.0",
     "ipykernel>=6.0",
     "langgraph-cli[inmem]>=0.4.43",

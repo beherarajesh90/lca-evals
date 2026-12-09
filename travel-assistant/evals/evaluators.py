@@ -6,7 +6,8 @@ LangSmith, they're plain dicts. convert_to_messages turns both into message
 objects, so these evaluators work on either.
 """
 
-from langchain.chat_models import init_chat_model
+from functools import lru_cache
+
 from langchain_core.messages import AIMessage, convert_to_messages
 from pydantic import BaseModel, Field
 
@@ -44,7 +45,9 @@ class Grade(BaseModel):
     passed: bool
 
 
-judge = init_chat_model("openai:gpt-5.5").with_structured_output(Grade)
+@lru_cache(maxsize=1)
+def _get_judge():
+    return config.init_model().with_structured_output(Grade)
 
 
 def _ask_judge(key: str, question: str, inputs: dict, outputs: dict) -> dict:
@@ -63,7 +66,7 @@ def _ask_judge(key: str, question: str, inputs: dict, outputs: dict) -> dict:
 Flight details in the reply come from the airline's booking system. Take the times, routes, and prices as correct.
 
 {question}"""
-    grade = judge.invoke(prompt)
+    grade = _get_judge().invoke(prompt)
     return {"key": key, "score": grade.passed, "comment": grade.reasoning}
 
 

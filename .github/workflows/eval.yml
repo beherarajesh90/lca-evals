@@ -10,8 +10,9 @@ name: Evals
 # and the examples that pass on main but fail on the PR. Each new push updates
 # the same comment.
 #
-# Add LANGSMITH_API_KEY and OPENAI_API_KEY under Settings > Secrets and
-# variables > Actions on your repo. The key's workspace needs the
+# Add LANGSMITH_API_KEY and your model provider key (OPENROUTER_API_KEY,
+# GEMINI_API_KEY, or OPENAI_API_KEY) under Settings > Secrets and variables >
+# Actions on your repo. The key's workspace needs the
 # travel-assistant-flight-questions dataset from 1.1.
 #
 # Two optional secrets, also under Settings > Secrets and variables > Actions.
@@ -68,7 +69,11 @@ jobs:
       - name: Run evals on ${{ matrix.side }}
         env:
           LANGSMITH_API_KEY: ${{ secrets.LANGSMITH_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TRAVEL_VENDOR: ${{ vars.TRAVEL_VENDOR }}
+          TRAVEL_MODEL: ${{ vars.TRAVEL_MODEL }}
           LANGSMITH_WORKSPACE_ID: ${{ secrets.LANGSMITH_WORKSPACE_ID }}
           LANGSMITH_ENDPOINT: ${{ secrets.LANGSMITH_ENDPOINT }}
           LANGSMITH_TRACING: "true"
