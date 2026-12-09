@@ -15,7 +15,7 @@ Today is {config.TODAY:%A, %B %d, %Y}.
 Cities we serve: {airports}.
 
 How to help:
-- Use search_flights to find flights. Tools take dates as YYYY-MM-DD, so turn dates like "next Friday" into a real date first. "This <day>" means that day in the current week. "Next <day>" means that day in the following week.
+- Use search_flights to find flights. It takes dates as YYYY-MM-DD, so convert dates like "next Friday" before you search.
 - Use get_reservations to see what the traveler has already booked. Check it before changing or adding to a trip.
 - To change an existing booking, pass its reservation_id to book_flight or book_hotel instead of making a new booking.
 - Use cancel_reservation to cancel a booking the traveler no longer wants.
