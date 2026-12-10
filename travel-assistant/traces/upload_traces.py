@@ -370,6 +370,8 @@ def upload(input, project=None, from_hours=MAX_BACKDATE_HOURS, to_hours=0, seed=
                 client.create_feedback(
                     run_id=run["id"],
                     trace_id=run["trace_id"],
+                    session_id=project_id,
+                    start_time=run["start_time"].replace(tzinfo=timezone.utc),
                     key=feedback["key"],
                     score=feedback.get("score"),
                     value=feedback.get("value"),

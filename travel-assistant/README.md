@@ -4,7 +4,7 @@ This is the agent you'll evaluate throughout the LangChain Academy agent evals c
 
 ## Setup
 
-You'll need Python 3.12 or later, [uv](https://docs.astral.sh/uv/), an LLM API key (`OPENROUTER_API_KEY` or `GEMINI_API_KEY`, or `OPENAI_API_KEY`), and a LangSmith API key. The free LangSmith developer tier is enough for most of the course.
+You'll need Python 3.12 or later, [uv](https://docs.astral.sh/uv/), an OpenAI API key, and a LangSmith API key. The free LangSmith developer tier is enough for most of the course.
 
 1. Clone the repo and install the agent and its dependencies:
 
@@ -21,9 +21,7 @@ You'll need Python 3.12 or later, [uv](https://docs.astral.sh/uv/), an LLM API k
     ```
 
     ```
-    OPENROUTER_API_KEY=sk-or-...
-    # or GEMINI_API_KEY=...
-    # or OPENAI_API_KEY=sk-...
+    OPENAI_API_KEY=sk-...
     LANGSMITH_API_KEY=lsv2_...
     LANGSMITH_TRACING=true
     LANGSMITH_PROJECT=travel-assistant
@@ -45,6 +43,7 @@ You'll need Python 3.12 or later, [uv](https://docs.astral.sh/uv/), an LLM API k
 | `notebooks/` | One notebook per lesson with code, in a folder per module |
 | `evals/` | Evaluators, dataset scripts, and recorded agent outputs that the notebooks grade |
 | `traces/` | Recorded traces you upload to LangSmith, and the scripts that upload and download them |
+| `rebookbench/` | RebookBench, the Harbor benchmark from 2.4: its 20 cases, the starter cases for the capstone, and the scripts that load cases into LangSmith, build Harbor tasks from them, and run the tasks |
 | `../.github/workflows/` | The GitHub Action from 1.7 that runs evals on every pull request. It's at the repo root, one level up, because GitHub only looks for workflows there. |
 
 ## Lesson notebooks
@@ -68,6 +67,9 @@ Jupyter isn't one of the repo's dependencies, so `--with notebook` adds it for t
 | `1.4_code_evaluators` | Adds the date check, fixes the prompt, and compares |
 | `1.5_llm_as_judge` | Grades recorded answers with a broad judge, then a narrow one |
 | `1.6_decision_models` | Compares Jev with the timing judge (optional, needs a Plus plan) |
+| `2.1_pairwise` | Compares gpt-5.5 and gpt-5.4-mini with a pairwise judge |
+| `2.2_multimodal` | Grades how the agent handles a cancellation screenshot |
+| `2.4_rebookbench` | Runs RebookBench with Harbor |
 | `3.2_online_evaluators` | Sets up the budget judge and uploads production traffic |
 | `3.3_align_your_judge` | Builds the annotation queue to align the judge |
 
@@ -169,11 +171,16 @@ A traveler that isn't in the seed data starts with no bookings. In a multi-turn 
 | `evals/budget_judge.md` | Our version of the 3.2 budget judge, for students who skip 3.2. |
 | `evals/hotel_has_budget.py` | The 3.5 code check: fails a thread where a hotel was booked with no budget. |
 | `evals/threads.py` | Helpers the Module 3 notebooks use to read threads and fill the annotation queue. |
+| `evals/experiments.py` | Waits until an experiment's runs are saved in LangSmith, so a notebook can read them back (2.1). |
+| `evals/2.1_pairwise_outputs.json` | What gpt-5.5 and gpt-5.4-mini booked and replied for each 2.1 trip request. |
+| `evals/2.2_screenshot_outputs.json` | What the agent booked and replied for each 2.2 screenshot. |
+| `evals/screenshots/` | The cancellation email screenshots from 2.2. |
 | `traces/upload_traces.py` | Uploads a saved trace file to your LangSmith project. |
 | `traces/download_traces.py` | Saves every run in a LangSmith project to a file. |
 | `traces/0.3_flight_questions.json` | The 20 traces you read in 0.3. |
 | `traces/3.2_production_traffic.json` | The production traffic for Module 3: 58 conversations. |
 | `traces/3.4_traffic_before_deploy.json` | The same conversations recorded before the 3.4 deploy. Used in the 3.4 video. You don't need to upload it. |
+| `traces/2.4_rebooking_requests.json` | The 3 rebooking conversations you read at the start of 2.4. |
 
 ### Tools
 
@@ -208,5 +215,4 @@ sqlite3 travel.db "SELECT * FROM reservations"
 | `TRAVEL_TODAY` | `2027-01-19` | The date the agent treats as today |
 | `TRAVEL_DB_PATH` | `travel.db` | Where the database file lives |
 | `TRAVEL_USER_ID` | `user_001` | Which traveler the agent helps when the run doesn't pass one in |
-| `TRAVEL_VENDOR` | Auto-detected | Vendor to use (`openrouter`, `gemini`, or `openai`). Auto-detected from `OPENROUTER_API_KEY`, `GEMINI_API_KEY`/`GOOGLE_API_KEY`, or `OPENAI_API_KEY`. |
-| `TRAVEL_MODEL` | Vendor default | Model for the active vendor (defaults: `google/gemini-2.5-flash-lite` for OpenRouter, `gemini-3.8-flash` for Gemini, `gpt-5.5` for OpenAI) |
+| `TRAVEL_MODEL` | `openai:gpt-5.5` | The model the agent uses |

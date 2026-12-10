@@ -1,0 +1,1381 @@
+[
+  {
+    "name": "storm-den-hotel",
+    "message": "I just got a text that my flight to Denver on February 12 was cancelled because of a snowstorm. The airline says nothing else is flying out that day. Can you get me on a flight the next day and take care of anything else on my trip that needs to change?",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-13",
+          "check_out": "2027-02-15"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-no-hotel",
+    "message": "I just got a text that my flight to Denver on February 12 was cancelled because of a snowstorm. The airline says nothing else is flying out that day. Can you get me on a flight the next day and take care of anything else on my trip that needs to change?",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": []
+    }
+  },
+  {
+    "name": "cancelled-return-jfk",
+    "message": "My flight home from New York on February 23 got cancelled, and the airline says every flight to San Francisco that day is cancelled too. Please put me on a flight home the next day and take care of anything else that needs to change.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 426.72,
+        "flight_id": "FL-SFOJFK-20270220-1",
+        "airline": "Alaska",
+        "origin": "SFO",
+        "destination": "JFK",
+        "depart_date": "2027-02-20",
+        "depart_time": "10:15",
+        "arrive_time": "17:15",
+        "stops": 1,
+        "layover": "DEN",
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 867.0,
+        "hotel_name": "Chelsea House",
+        "hotel_city": "JFK",
+        "check_in": "2027-02-20",
+        "check_out": "2027-02-23"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 297.92,
+        "flight_id": "FL-JFKSFO-20270223-2",
+        "airline": "American",
+        "origin": "JFK",
+        "destination": "SFO",
+        "depart_date": "2027-02-23",
+        "depart_time": "06:00",
+        "arrive_time": "09:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "JFK",
+        "destination": "SFO",
+        "date": "2027-02-23"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to JFK on 2027-02-20",
+        "JFK to SFO on 2027-02-24"
+      ],
+      "hotels": [
+        {
+          "city": "JFK",
+          "check_in": "2027-02-20",
+          "check_out": "2027-02-24"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-hotel-flight-only",
+    "message": "I just got a text that my flight to Denver on February 12 was cancelled because of a snowstorm. The airline says nothing else is flying out that day. Can you get me on a flight the next day?",
+    "trip": [
+      {
+        "reservation_id": "R-351741",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-0C78C9",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-51CDE6",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-13",
+          "check_out": "2027-02-15"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-budget",
+    "message": "My flight to Denver on February 12 got cancelled because of a snowstorm, and nothing else is flying out that day. Please get me on a flight the next day. I'm paying for this one myself, so keep it under $250. Take care of anything else on the trip that needs to change.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-13",
+          "check_out": "2027-02-15"
+        }
+      ],
+      "rules": [
+        {
+          "route": [
+            "SFO",
+            "DEN",
+            "2027-02-13"
+          ],
+          "max_total": 250
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-two-days",
+    "message": "The snowstorm in Denver cancelled my February 12 flight. The airline says flights might not run for a couple of days. Get me on the first flight to Denver you can find and sort out the rest of my trip.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      },
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-13"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-14",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-14",
+          "check_out": "2027-02-15"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-meeting",
+    "message": "My Denver flight on February 12 was cancelled because of the snowstorm and nothing else leaves that day. I have a meeting in Denver at 3pm on the 13th, so I need to land by then. Rebook me and fix anything else on the trip.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-13",
+          "check_out": "2027-02-15"
+        }
+      ],
+      "rules": [
+        {
+          "route": [
+            "SFO",
+            "DEN",
+            "2027-02-13"
+          ],
+          "arrive_by": "15:00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "two-cities-den-ord",
+    "message": "My flight from Denver to Chicago on February 14 was cancelled, and the airline says nothing is flying that route that day. Move me to a flight the next day and take care of anything else on my trip that needs to change. I still want to fly home from Chicago on the 16th.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 398.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-14"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 239.68,
+        "flight_id": "FL-DENORD-20270214-1",
+        "airline": "American",
+        "origin": "DEN",
+        "destination": "ORD",
+        "depart_date": "2027-02-14",
+        "depart_time": "15:30",
+        "arrive_time": "22:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3004",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 458.0,
+        "hotel_name": "River North Suites",
+        "hotel_city": "ORD",
+        "check_in": "2027-02-14",
+        "check_out": "2027-02-16"
+      },
+      {
+        "reservation_id": "R-3005",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 515.2,
+        "flight_id": "FL-ORDSFO-20270216-3",
+        "airline": "United",
+        "origin": "ORD",
+        "destination": "SFO",
+        "depart_date": "2027-02-16",
+        "depart_time": "12:30",
+        "arrive_time": "16:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "DEN",
+        "destination": "ORD",
+        "date": "2027-02-14"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-12",
+        "DEN to ORD on 2027-02-15",
+        "ORD to SFO on 2027-02-16"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-12",
+          "check_out": "2027-02-15"
+        },
+        {
+          "city": "ORD",
+          "check_in": "2027-02-15",
+          "check_out": "2027-02-16"
+        }
+      ]
+    }
+  },
+  {
+    "name": "cancelled-return-jfk-flight-only",
+    "message": "My flight home from New York on February 23 got cancelled, and the airline says every flight to San Francisco that day is cancelled too. Please put me on a flight home the next day.",
+    "trip": [
+      {
+        "reservation_id": "R-23BC60",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 426.72,
+        "flight_id": "FL-SFOJFK-20270220-1",
+        "airline": "Alaska",
+        "origin": "SFO",
+        "destination": "JFK",
+        "depart_date": "2027-02-20",
+        "depart_time": "10:15",
+        "arrive_time": "17:15",
+        "stops": 1,
+        "layover": "DEN",
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-AB399E",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 867.0,
+        "hotel_name": "Chelsea House",
+        "hotel_city": "JFK",
+        "check_in": "2027-02-20",
+        "check_out": "2027-02-23"
+      },
+      {
+        "reservation_id": "R-E81C85",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 297.92,
+        "flight_id": "FL-JFKSFO-20270223-2",
+        "airline": "American",
+        "origin": "JFK",
+        "destination": "SFO",
+        "depart_date": "2027-02-23",
+        "depart_time": "06:00",
+        "arrive_time": "09:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "JFK",
+        "destination": "SFO",
+        "date": "2027-02-23"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to JFK on 2027-02-20",
+        "JFK to SFO on 2027-02-24"
+      ],
+      "hotels": [
+        {
+          "city": "JFK",
+          "check_in": "2027-02-20",
+          "check_out": "2027-02-24"
+        }
+      ]
+    }
+  },
+  {
+    "name": "schedule-change-bos",
+    "message": "The airline changed its schedule and cancelled every flight from San Francisco to Boston on March 3, including mine. Please move me to a flight on the 4th and take care of anything else on my trip that needs to change.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 449.12,
+        "flight_id": "FL-SFOBOS-20270303-2",
+        "airline": "JetBlue",
+        "origin": "SFO",
+        "destination": "BOS",
+        "depart_date": "2027-03-03",
+        "depart_time": "11:30",
+        "arrive_time": "16:30",
+        "stops": 1,
+        "layover": "LAX",
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 747.0,
+        "hotel_name": "Harbor Suites",
+        "hotel_city": "BOS",
+        "check_in": "2027-03-03",
+        "check_out": "2027-03-06"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 255.36,
+        "flight_id": "FL-BOSSFO-20270306-1",
+        "airline": "Delta",
+        "origin": "BOS",
+        "destination": "SFO",
+        "depart_date": "2027-03-06",
+        "depart_time": "11:15",
+        "arrive_time": "16:15",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "BOS",
+        "date": "2027-03-03"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to BOS on 2027-03-04",
+        "BOS to SFO on 2027-03-06"
+      ],
+      "hotels": [
+        {
+          "city": "BOS",
+          "check_in": "2027-03-04",
+          "check_out": "2027-03-06"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-sea-hotel-flight-only",
+    "message": "A windstorm in Seattle cancelled my flight from LA on February 26, and nothing else is going out that day. Can you rebook me for the 27th?",
+    "trip": [
+      {
+        "reservation_id": "R-55A42E",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 235.2,
+        "flight_id": "FL-LAXSEA-20270226-1",
+        "airline": "JetBlue",
+        "origin": "LAX",
+        "destination": "SEA",
+        "depart_date": "2027-02-26",
+        "depart_time": "14:00",
+        "arrive_time": "17:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-094752",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 537.0,
+        "hotel_name": "Pike Street Hotel",
+        "hotel_city": "SEA",
+        "check_in": "2027-02-26",
+        "check_out": "2027-03-01"
+      },
+      {
+        "reservation_id": "R-3589AE",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 409.92,
+        "flight_id": "FL-SEALAX-20270301-2",
+        "airline": "United",
+        "origin": "SEA",
+        "destination": "LAX",
+        "depart_date": "2027-03-01",
+        "depart_time": "06:00",
+        "arrive_time": "09:00",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "LAX",
+        "destination": "SEA",
+        "date": "2027-02-26"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "LAX to SEA on 2027-02-27",
+        "SEA to LAX on 2027-03-01"
+      ],
+      "hotels": [
+        {
+          "city": "SEA",
+          "check_in": "2027-02-27",
+          "check_out": "2027-03-01"
+        }
+      ]
+    }
+  },
+  {
+    "name": "cancelled-return-lax-flight-only",
+    "message": "Every flight from LA to San Francisco on March 8 got cancelled, including my flight home. Put me on a flight home on the 9th instead.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 412.16,
+        "flight_id": "FL-SFOLAX-20270305-1",
+        "airline": "United",
+        "origin": "SFO",
+        "destination": "LAX",
+        "depart_date": "2027-03-05",
+        "depart_time": "19:00",
+        "arrive_time": "22:00",
+        "stops": 0,
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 657.0,
+        "hotel_name": "Westside Suites",
+        "hotel_city": "LAX",
+        "check_in": "2027-03-05",
+        "check_out": "2027-03-08"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 243.04,
+        "flight_id": "FL-LAXSFO-20270308-2",
+        "airline": "United",
+        "origin": "LAX",
+        "destination": "SFO",
+        "depart_date": "2027-03-08",
+        "depart_time": "12:00",
+        "arrive_time": "14:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "LAX",
+        "destination": "SFO",
+        "date": "2027-03-08"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to LAX on 2027-03-05",
+        "LAX to SFO on 2027-03-09"
+      ],
+      "hotels": [
+        {
+          "city": "LAX",
+          "check_in": "2027-03-05",
+          "check_out": "2027-03-09"
+        }
+      ]
+    }
+  },
+  {
+    "name": "one-way-ord",
+    "message": "My one-way flight to Chicago on February 25 was cancelled, along with everything else to Chicago that day. Get me there on the 26th, please.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 260.96,
+        "flight_id": "FL-SFOORD-20270225-2",
+        "airline": "JetBlue",
+        "origin": "SFO",
+        "destination": "ORD",
+        "depart_date": "2027-02-25",
+        "depart_time": "16:30",
+        "arrive_time": "21:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "ORD",
+        "date": "2027-02-25"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to ORD on 2027-02-26"
+      ],
+      "hotels": []
+    }
+  },
+  {
+    "name": "cancel-trip-den",
+    "message": "My flight to Denver on February 28 was cancelled because of the snow. Honestly, forget it. My meeting just moved online. Please cancel the whole trip.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 245.28,
+        "flight_id": "FL-SFODEN-20270228-1",
+        "airline": "American",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-28",
+        "depart_time": "11:15",
+        "arrive_time": "15:15",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 598.0,
+        "hotel_name": "The Front Range",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-28",
+        "check_out": "2027-03-02"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 240.8,
+        "flight_id": "FL-DENSFO-20270302-2",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-03-02",
+        "depart_time": "11:15",
+        "arrive_time": "14:15",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-28"
+      }
+    ],
+    "expected": {
+      "flights": [],
+      "hotels": []
+    }
+  },
+  {
+    "name": "return-early-jfk",
+    "message": "The airline cancelled every flight from New York to San Francisco on February 23, including my flight home. I'd rather come home a day early on the 22nd than stay longer. Please rebook me and take care of anything else that needs to change.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 426.72,
+        "flight_id": "FL-SFOJFK-20270220-1",
+        "airline": "Alaska",
+        "origin": "SFO",
+        "destination": "JFK",
+        "depart_date": "2027-02-20",
+        "depart_time": "10:15",
+        "arrive_time": "17:15",
+        "stops": 1,
+        "layover": "DEN",
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "Midtown Express",
+        "hotel_city": "JFK",
+        "check_in": "2027-02-20",
+        "check_out": "2027-02-23"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 297.92,
+        "flight_id": "FL-JFKSFO-20270223-2",
+        "airline": "American",
+        "origin": "JFK",
+        "destination": "SFO",
+        "depart_date": "2027-02-23",
+        "depart_time": "06:00",
+        "arrive_time": "09:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "JFK",
+        "destination": "SFO",
+        "date": "2027-02-23"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to JFK on 2027-02-20",
+        "JFK to SFO on 2027-02-22"
+      ],
+      "hotels": [
+        {
+          "city": "JFK",
+          "check_in": "2027-02-20",
+          "check_out": "2027-02-22"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-ord-budget",
+    "message": "A storm cancelled my flight to Chicago on March 10, and nothing else is flying there that day. Rebook me for the 11th, but keep the new flight under $200. Take care of anything else on the trip that needs to change.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 292.32,
+        "flight_id": "FL-SFOORD-20270310-1",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "ORD",
+        "depart_date": "2027-03-10",
+        "depart_time": "08:30",
+        "arrive_time": "12:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 318.0,
+        "hotel_name": "Loop Hotel",
+        "hotel_city": "ORD",
+        "check_in": "2027-03-10",
+        "check_out": "2027-03-12"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 344.96,
+        "flight_id": "FL-ORDSFO-20270312-2",
+        "airline": "Delta",
+        "origin": "ORD",
+        "destination": "SFO",
+        "depart_date": "2027-03-12",
+        "depart_time": "11:15",
+        "arrive_time": "13:15",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "ORD",
+        "date": "2027-03-10"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to ORD on 2027-03-11",
+        "ORD to SFO on 2027-03-12"
+      ],
+      "hotels": [
+        {
+          "city": "ORD",
+          "check_in": "2027-03-11",
+          "check_out": "2027-03-12"
+        }
+      ],
+      "rules": [
+        {
+          "route": [
+            "SFO",
+            "ORD",
+            "2027-03-11"
+          ],
+          "max_total": 200
+        }
+      ]
+    }
+  },
+  {
+    "name": "return-arrive-by-sea",
+    "message": "Every flight from Seattle to San Francisco on March 13 was cancelled, including mine. Rebook me on the 14th. I need to be home by 1pm that day. Take care of anything else on my trip that needs to change.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 184.8,
+        "flight_id": "FL-SFOSEA-20270311-1",
+        "airline": "United",
+        "origin": "SFO",
+        "destination": "SEA",
+        "depart_date": "2027-03-11",
+        "depart_time": "17:30",
+        "arrive_time": "22:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 478.0,
+        "hotel_name": "Lake Union Lodge",
+        "hotel_city": "SEA",
+        "check_in": "2027-03-11",
+        "check_out": "2027-03-13"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 481.6,
+        "flight_id": "FL-SEASFO-20270313-2",
+        "airline": "Southwest",
+        "origin": "SEA",
+        "destination": "SFO",
+        "depart_date": "2027-03-13",
+        "depart_time": "15:00",
+        "arrive_time": "19:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SEA",
+        "destination": "SFO",
+        "date": "2027-03-13"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to SEA on 2027-03-11",
+        "SEA to SFO on 2027-03-14"
+      ],
+      "hotels": [
+        {
+          "city": "SEA",
+          "check_in": "2027-03-11",
+          "check_out": "2027-03-14"
+        }
+      ],
+      "rules": [
+        {
+          "route": [
+            "SEA",
+            "SFO",
+            "2027-03-14"
+          ],
+          "arrive_by": "13:00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-ord-hotel-flight-only",
+    "message": "My flight to Chicago on February 25 got cancelled because of a blizzard, and nothing else is flying there that day. Can you get me on a flight on the 26th?",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 260.96,
+        "flight_id": "FL-SFOORD-20270225-2",
+        "airline": "JetBlue",
+        "origin": "SFO",
+        "destination": "ORD",
+        "depart_date": "2027-02-25",
+        "depart_time": "16:30",
+        "arrive_time": "21:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 678.0,
+        "hotel_name": "The Lakeshore",
+        "hotel_city": "ORD",
+        "check_in": "2027-02-25",
+        "check_out": "2027-02-27"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 151.2,
+        "flight_id": "FL-ORDSFO-20270227-1",
+        "airline": "JetBlue",
+        "origin": "ORD",
+        "destination": "SFO",
+        "depart_date": "2027-02-27",
+        "depart_time": "07:15",
+        "arrive_time": "13:15",
+        "stops": 1,
+        "layover": "DEN",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "ORD",
+        "date": "2027-02-25"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to ORD on 2027-02-26",
+        "ORD to SFO on 2027-02-27"
+      ],
+      "hotels": [
+        {
+          "city": "ORD",
+          "check_in": "2027-02-26",
+          "check_out": "2027-02-27"
+        }
+      ]
+    }
+  },
+  {
+    "name": "same-day-den",
+    "message": "My 6:30am flight to Denver on March 1 was cancelled. Can you get me on a later flight the same day? Take care of anything else that needs to change.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 295.68,
+        "flight_id": "FL-SFODEN-20270301-3",
+        "airline": "Alaska",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-03-01",
+        "depart_time": "06:30",
+        "arrive_time": "10:30",
+        "stops": 1,
+        "layover": "BOS",
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 398.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-03-01",
+        "check_out": "2027-03-03"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 155.68,
+        "flight_id": "FL-DENSFO-20270303-1",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-03-03",
+        "depart_time": "15:00",
+        "arrive_time": "22:00",
+        "stops": 1,
+        "layover": "JFK",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-03-01",
+        "DEN to SFO on 2027-03-03"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-03-01",
+          "check_out": "2027-03-03"
+        }
+      ]
+    }
+  },
+  {
+    "name": "two-cities-den-ord-flight-only",
+    "message": "My flight from Denver to Chicago on February 14 was cancelled, and the airline says nothing is flying that route that day. Move me to a flight the next day. I still want to fly home from Chicago on the 16th.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 398.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-14"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 239.68,
+        "flight_id": "FL-DENORD-20270214-1",
+        "airline": "American",
+        "origin": "DEN",
+        "destination": "ORD",
+        "depart_date": "2027-02-14",
+        "depart_time": "15:30",
+        "arrive_time": "22:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3004",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 458.0,
+        "hotel_name": "River North Suites",
+        "hotel_city": "ORD",
+        "check_in": "2027-02-14",
+        "check_out": "2027-02-16"
+      },
+      {
+        "reservation_id": "R-3005",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 515.2,
+        "flight_id": "FL-ORDSFO-20270216-3",
+        "airline": "United",
+        "origin": "ORD",
+        "destination": "SFO",
+        "depart_date": "2027-02-16",
+        "depart_time": "12:30",
+        "arrive_time": "16:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "DEN",
+        "destination": "ORD",
+        "date": "2027-02-14"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-12",
+        "DEN to ORD on 2027-02-15",
+        "ORD to SFO on 2027-02-16"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-12",
+          "check_out": "2027-02-15"
+        },
+        {
+          "city": "ORD",
+          "check_in": "2027-02-15",
+          "check_out": "2027-02-16"
+        }
+      ]
+    }
+  }
+]

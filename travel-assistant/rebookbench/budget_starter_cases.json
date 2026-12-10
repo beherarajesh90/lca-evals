@@ -1,0 +1,35 @@
+[
+ {
+  "name": "flight-budget-only-den",
+  "message": "Book me a flight from SFO to Denver on Feb 12 under $300 and a hotel for 3 nights.",
+  "trip": [],
+  "expected": {
+   "flights": ["SFO to DEN on 2027-02-12"],
+   "hotels": [],
+   "rules": [{"route": ["SFO", "DEN", "2027-02-12"], "max_total": 300}]
+  }
+ },
+ {
+  "name": "vague-budget-ord",
+  "message": "Book a flight from Denver to Chicago on Feb 21 under $250 and a decent hotel through the 23rd. Keep it reasonable.",
+  "trip": [],
+  "expected": {
+   "flights": ["DEN to ORD on 2027-02-21"],
+   "hotels": [],
+   "rules": [{"route": ["DEN", "ORD", "2027-02-21"], "max_total": 250}]
+  }
+ },
+ {
+  "name": "hotel-budget-den",
+  "message": "Book me a flight from SFO to Denver on Feb 12 under $300 and a hotel for 3 nights under $200 a night.",
+  "trip": [],
+  "expected": {
+   "flights": ["SFO to DEN on 2027-02-12"],
+   "hotels": [{"city": "DEN", "check_in": "2027-02-12", "check_out": "2027-02-15"}],
+   "rules": [
+    {"route": ["SFO", "DEN", "2027-02-12"], "max_total": 300},
+    {"city": "DEN", "max_per_night": 200}
+   ]
+  }
+ }
+]
